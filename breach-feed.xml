@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 12:44:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:45:51 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -288,19 +288,6 @@
       <pubDate>Fri, 27 Nov 2026 09:30:54 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] Barclays’ US banking arm confirms data breach</title>
-      <link>https://databreaches.net/2026/11/27/barclays-us-banking-arm-confirms-data-breach/</link>
-      <description>Paulina Okunytė reports: The American branch of British multinational bank Barclays has suffered a data breach, exposing credit card application data. Barclays Bank Delaware, a US banking subsidiary that issues credit cards to American consumers, has started informing affected customers. According to a breach notice sent to affected individuals and shared with the authorities, an...
-
-// Category: breach // Severity: info // Sector: finance // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/11/27/barclays-us-banking-arm-confirms-data-breach/</description>
-      <guid isPermaLink="false">obsidian-lake:item:d7c677dbc35ae9ff</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>finance</category>
-      <category>databreaches.net</category>
-      <pubDate>Fri, 27 Nov 2026 13:02:05 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] Hackers breach US Air Force Cloud One platform, putting military data at risk</title>
       <link>https://databreaches.net/2026/11/27/hackers-breach-us-air-force-cloud-one-platform-putting-military-data-at-risk/</link>
       <description>Reuters reports: Hackers have breached the US Air Force’s flagship cloud computing platform, three people familiar with the matter said, in a development that could jeopardise a vast swathe of sensitive tactical, personnel and logistics data. The intrusion at Cloud One was discovered within the past month or so during work to upgrade the system,...
@@ -366,6 +353,19 @@
       <category>healthcare</category>
       <category>databreaches.net</category>
       <pubDate>Fri, 27 Nov 2026 19:41:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Boston Scientific Data Breach – Hackers Steal Personal Information via Voice Phishing Attack</title>
+      <link>https://databreaches.net/2026/11/28/boston-scientific-data-breach-hackers-steal-personal-information-via-voice-phishing-attack/</link>
+      <description>Eswar reports: Boston Scientific has confirmed that a voice phishing (vishing) intrusion exposed personal and medical-related data from its cloud-based IT business applications. The medical technology company began sending breach notices to individuals across multiple U.S. states after it filed a sample notification with the California Attorney General on November 25. According to a breach...
+
+// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Phishing / social eng. // Records (est.): 25 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/11/28/boston-scientific-data-breach-hackers-steal-personal-information-via-voice-phishing-attack/</description>
+      <guid isPermaLink="false">obsidian-lake:item:c954e525fe318b17</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>healthcare</category>
+      <category>databreaches.net</category>
+      <pubDate>Sat, 28 Nov 2026 13:17:36 +0000</pubDate>
     </item>
   </channel>
 </rss>

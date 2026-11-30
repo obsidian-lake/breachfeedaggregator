@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 01:08:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 10:19:20 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -218,34 +218,6 @@
       <pubDate>Mon, 19 Oct 2026 13:48:56 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] Data Breaches Announced by PayrHealth &amp; MedCom Solutions</title>
-      <link>https://www.hipaajournal.com/data-breaches-announced-by-payrhealth-medcom-solutions/</link>
-      <description>&lt;p&gt;Cyberattacks involving unauthorized access to patient data have been announced by PayrHealth in Texas and MedCom Solutions in Pennsylvania. PayrHealth [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/data-breaches-announced-by-payrhealth-medcom-solutions/"&gt;Data Breaches Announced by PayrHealth &amp;#038; MedCom Solutions&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/data-breaches-announced-by-payrhealth-medcom-solutions/</description>
-      <guid isPermaLink="false">obsidian-lake:item:eeb2793ff024fd0d</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Tue, 24 Nov 2026 11:00:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · MEDIUM] Colla Health Data Breach Affects 336K Individuals</title>
-      <link>https://www.hipaajournal.com/colla-health-bausch-health-opn-healthcare-data-breaches/</link>
-      <description>&lt;p&gt;A data breach at Colla Health has affected more than 336,400 individuals. Data breaches have also been announced by Bausch [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/colla-health-bausch-health-opn-healthcare-data-breaches/"&gt;Colla Health Data Breach Affects 336K Individuals&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: medium // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 336,400 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/colla-health-bausch-health-opn-healthcare-data-breaches/</description>
-      <guid isPermaLink="false">obsidian-lake:item:7e69b6a2d0ecde98</guid>
-      <category>breach</category>
-      <category>medium</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Tue, 24 Nov 2026 11:00:56 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] Pediatric Healthcare Providers Settle Class Action Data Breach Lawsuits</title>
       <link>https://www.hipaajournal.com/pediatric-healthcare-providers-data-breach-settlements/</link>
       <description>&lt;p&gt;Pediatric Otolaryngology Head &amp;#38; Neck Surgery Associates, P.A. and Lakeside Pediatric &amp;#38; Adolescent Medicine, P.L.L.C. have agreed to settle class [&amp;#8230;]&lt;/p&gt;
@@ -340,6 +312,34 @@
       <category>healthcare</category>
       <category>databreaches.net</category>
       <pubDate>Sat, 28 Nov 2026 13:17:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Boston Scientific Notifies Individuals About May 2026 Vishing Incident</title>
+      <link>https://www.hipaajournal.com/boston-scientific-vishing-incident/</link>
+      <description>&lt;p&gt;The Massachusetts-based biotechnology and biomedical engineering firm Boston Scientific has started mailing notification letters to individuals whose personal information was compromised [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/boston-scientific-vishing-incident/"&gt;Boston Scientific Notifies Individuals About May 2026 Vishing Incident&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Phishing / social eng. // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/boston-scientific-vishing-incident/</description>
+      <guid isPermaLink="false">obsidian-lake:item:894c2deebbf6af2d</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>healthcare</category>
+      <category>hipaajournal</category>
+      <pubDate>Mon, 30 Nov 2026 09:45:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Doctors Imaging Group Settles Class Action Lawsuit Over 2024 Data Breach</title>
+      <link>https://www.hipaajournal.com/doctors-imaging-group-data-breach-settlement/</link>
+      <description>&lt;p&gt;A settlement has been negotiated to resolve a consolidated class action lawsuit against the Florida radiology group practice Doctors Imaging [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/doctors-imaging-group-data-breach-settlement/"&gt;Doctors Imaging Group Settles Class Action Lawsuit Over 2024 Data Breach&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/doctors-imaging-group-data-breach-settlement/</description>
+      <guid isPermaLink="false">obsidian-lake:item:04c03771a7b0c52e</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>healthcare</category>
+      <category>hipaajournal</category>
+      <pubDate>Mon, 30 Nov 2026 10:05:36 +0000</pubDate>
     </item>
   </channel>
 </rss>

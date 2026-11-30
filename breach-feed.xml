@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 10:19:20 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:32:51 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -218,20 +218,6 @@
       <pubDate>Mon, 19 Oct 2026 13:48:56 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] Pediatric Healthcare Providers Settle Class Action Data Breach Lawsuits</title>
-      <link>https://www.hipaajournal.com/pediatric-healthcare-providers-data-breach-settlements/</link>
-      <description>&lt;p&gt;Pediatric Otolaryngology Head &amp;#38; Neck Surgery Associates, P.A. and Lakeside Pediatric &amp;#38; Adolescent Medicine, P.L.L.C. have agreed to settle class [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/pediatric-healthcare-providers-data-breach-settlements/"&gt;Pediatric Healthcare Providers Settle Class Action Data Breach Lawsuits&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/pediatric-healthcare-providers-data-breach-settlements/</description>
-      <guid isPermaLink="false">obsidian-lake:item:9861a6fab02d0dbc</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Wed, 25 Nov 2026 12:03:29 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · HIGH] Cardiology Associates of Mobile and Teklinks Pay $1.25M to Settle Data Breach Lawsuit</title>
       <link>https://www.hipaajournal.com/cardiology-associates-mobile-teklinks-data-breach-settlement/</link>
       <description>&lt;p&gt;Cardiology Associates of Mobile and its IT service provider, Teklinks, Inc., have agreed to pay $1,250,000 to settle a class [&amp;#8230;]&lt;/p&gt;
@@ -260,19 +246,6 @@
       <pubDate>Fri, 27 Nov 2026 09:30:54 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] US Air Force cloud platform reportedly hacked in latest federal breach</title>
-      <link>https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/</link>
-      <description>Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]
-
-// Category: breach // Severity: info // Sector: gov // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: bleepingcomputer // Original: https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/</description>
-      <guid isPermaLink="false">obsidian-lake:item:2778b393e6347199</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>gov</category>
-      <category>bleepingcomputer</category>
-      <pubDate>Fri, 27 Nov 2026 15:09:40 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] September 2026 Healthcare Data Breach Report</title>
       <link>https://www.hipaajournal.com/september-2026-healthcare-data-breach-report/</link>
       <description>&lt;p&gt;There was an increase in reported healthcare data breaches in September, which rose 25% month-over-month. Based on current listings on [&amp;#8230;]&lt;/p&gt;
@@ -299,19 +272,6 @@
       <category>healthcare</category>
       <category>hipaajournal</category>
       <pubDate>Fri, 27 Nov 2026 18:01:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] Boston Scientific Data Breach – Hackers Steal Personal Information via Voice Phishing Attack</title>
-      <link>https://databreaches.net/2026/11/28/boston-scientific-data-breach-hackers-steal-personal-information-via-voice-phishing-attack/</link>
-      <description>Eswar reports: Boston Scientific has confirmed that a voice phishing (vishing) intrusion exposed personal and medical-related data from its cloud-based IT business applications. The medical technology company began sending breach notices to individuals across multiple U.S. states after it filed a sample notification with the California Attorney General on November 25. According to a breach...
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Phishing / social eng. // Records (est.): 25 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/11/28/boston-scientific-data-breach-hackers-steal-personal-information-via-voice-phishing-attack/</description>
-      <guid isPermaLink="false">obsidian-lake:item:c954e525fe318b17</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>databreaches.net</category>
-      <pubDate>Sat, 28 Nov 2026 13:17:36 +0000</pubDate>
     </item>
     <item>
       <title>[BREACH · INFO] Boston Scientific Notifies Individuals About May 2026 Vishing Incident</title>

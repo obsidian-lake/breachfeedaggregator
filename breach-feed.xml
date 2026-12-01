@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:32:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:42:22 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -232,20 +232,6 @@
       <pubDate>Thu, 26 Nov 2026 11:30:42 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · MEDIUM] 100,000 Potentially Impacted by Colorado Data Breach</title>
-      <link>https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/</link>
-      <description>&lt;p&gt;Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/"&gt;100,000 Potentially Impacted by Colorado Data Breach&lt;/a&gt; appeared first on &lt;a href="https://www.securityweek.com"&gt;SecurityWeek&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: medium // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 100,000 // $ (est.): $0 // Source: securityweek // Original: https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/</description>
-      <guid isPermaLink="false">obsidian-lake:item:23a75a0070d3fc23</guid>
-      <category>breach</category>
-      <category>medium</category>
-      <category>other</category>
-      <category>securityweek</category>
-      <pubDate>Fri, 27 Nov 2026 09:30:54 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] September 2026 Healthcare Data Breach Report</title>
       <link>https://www.hipaajournal.com/september-2026-healthcare-data-breach-report/</link>
       <description>&lt;p&gt;There was an increase in reported healthcare data breaches in September, which rose 25% month-over-month. Based on current listings on [&amp;#8230;]&lt;/p&gt;
@@ -300,6 +286,20 @@
       <category>healthcare</category>
       <category>hipaajournal</category>
       <pubDate>Mon, 30 Nov 2026 10:05:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · CRITICAL] Quantum Health Ransomware Suspects Arrested in Ukraine</title>
+      <link>https://www.hipaajournal.com/quantum-health-ransomware-attack-suspects-arrested/</link>
+      <description>&lt;p&gt;Ukrainian authorities have arrested four suspected key members of an international ransomware group that extorted more than $40 million from [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/quantum-health-ransomware-attack-suspects-arrested/"&gt;Quantum Health Ransomware Suspects Arrested in Ukraine&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: critical // Sector: healthcare // Actor: Unattributed // Vector: Ransomware // Records (est.): 40,000,000 // $ (est.): $40,000,000 // Source: hipaajournal // Original: https://www.hipaajournal.com/quantum-health-ransomware-attack-suspects-arrested/</description>
+      <guid isPermaLink="false">obsidian-lake:item:e4804730e10b871c</guid>
+      <category>breach</category>
+      <category>critical</category>
+      <category>healthcare</category>
+      <category>hipaajournal</category>
+      <pubDate>Tue, 01 Dec 2026 14:12:11 +0000</pubDate>
     </item>
   </channel>
 </rss>

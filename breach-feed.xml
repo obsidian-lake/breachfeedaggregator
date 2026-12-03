@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:54:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:39:20 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -218,34 +218,6 @@
       <pubDate>Mon, 19 Oct 2026 13:48:56 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] September 2026 Healthcare Data Breach Report</title>
-      <link>https://www.hipaajournal.com/september-2026-healthcare-data-breach-report/</link>
-      <description>&lt;p&gt;There was an increase in reported healthcare data breaches in September, which rose 25% month-over-month. Based on current listings on [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/september-2026-healthcare-data-breach-report/"&gt;September 2026 Healthcare Data Breach Report&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/september-2026-healthcare-data-breach-report/</description>
-      <guid isPermaLink="false">obsidian-lake:item:60cdd72362829fbf</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Fri, 27 Nov 2026 15:49:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] Ransomware Attacks Spike 23% in October with Recovery Taking Weeks</title>
-      <link>https://www.hipaajournal.com/ransomware-attacks-spike-23-recovery-taking-weeks/</link>
-      <description>&lt;p&gt;A recent analysis of ransomware attacks has revealed that while the digital forensic investigation is often completed within 48 hours [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/ransomware-attacks-spike-23-recovery-taking-weeks/"&gt;Ransomware Attacks Spike 23% in October with Recovery Taking Weeks&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Ransomware // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/ransomware-attacks-spike-23-recovery-taking-weeks/</description>
-      <guid isPermaLink="false">obsidian-lake:item:66fb0ae8d1dbb642</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Fri, 27 Nov 2026 18:01:05 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] Boston Scientific Notifies Individuals About May 2026 Vishing Incident</title>
       <link>https://www.hipaajournal.com/boston-scientific-vishing-incident/</link>
       <description>&lt;p&gt;The Massachusetts-based biotechnology and biomedical engineering firm Boston Scientific has started mailing notification letters to individuals whose personal information was compromised [&amp;#8230;]&lt;/p&gt;
@@ -316,17 +288,84 @@
       <pubDate>Tue, 01 Dec 2026 17:25:04 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] Government systems in Illinois, Alabama taken down after cybersecurity incidents</title>
-      <link>https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site</link>
-      <description>Cook County Illinois' Circuit Court faced a cyberattack and subsequent disruptions on Thanksgiving, and Alabama's state pension system had to take its site offline.
+      <title>[BREACH · CRITICAL] Proliance Surgeons Discloses Cybersecurity Incident Affecting 1.69M Patients</title>
+      <link>https://www.hipaajournal.com/proliance-surgeons-data-breach/</link>
+      <description>&lt;p&gt;Proliance Surgeons, a Seattle-based independent group of specialists and surgeons that provides surgical and nonsurgical treatments to patients in Washington [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/proliance-surgeons-data-breach/"&gt;Proliance Surgeons Discloses Cybersecurity Incident Affecting 1.69M Patients&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
 
-// Category: breach // Severity: info // Sector: gov // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site</description>
-      <guid isPermaLink="false">obsidian-lake:item:b66418eba9c48f7d</guid>
+// Category: breach // Severity: critical // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 1,690,000 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/proliance-surgeons-data-breach/</description>
+      <guid isPermaLink="false">obsidian-lake:item:8ebd3343ac2828db</guid>
+      <category>breach</category>
+      <category>critical</category>
+      <category>healthcare</category>
+      <category>hipaajournal</category>
+      <pubDate>Wed, 02 Dec 2026 14:27:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · CRITICAL] Lawmakers Probe Data Security at ID Verification Firms</title>
+      <link>https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/</link>
+      <description>Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.
+
+// Category: breach // Severity: critical // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 153,000,000 // $ (est.): $0 // Source: krebsonsecurity // Original: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/</description>
+      <guid isPermaLink="false">obsidian-lake:item:ff8cc1b2d0ddadfe</guid>
+      <category>breach</category>
+      <category>critical</category>
+      <category>other</category>
+      <category>krebsonsecurity</category>
+      <pubDate>Wed, 02 Dec 2026 15:17:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · CRITICAL] Lawmakers Probe Data Security at ID Verification Firms</title>
+      <link>https://databreaches.net/2026/12/02/lawmakers-probe-data-security-at-id-verification-firms/</link>
+      <description>Brian Krebs reports: Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two...
+
+// Category: breach // Severity: critical // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 153,000,000 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/02/lawmakers-probe-data-security-at-id-verification-firms/</description>
+      <guid isPermaLink="false">obsidian-lake:item:d19ee589660f89bd</guid>
+      <category>breach</category>
+      <category>critical</category>
+      <category>other</category>
+      <category>databreaches.net</category>
+      <pubDate>Wed, 02 Dec 2026 22:03:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] LifeStance Health Confirms Security Incident, Investigating Scope (1)</title>
+      <link>https://databreaches.net/2026/12/02/lifestance-health-confirms-security-incident-investigating-scope/</link>
+      <description>LifeStance Health is a U.S. mental and behavioral healthcare provider offering both in-person and telehealth outpatient services in 35 states. Available evidence suggests a new group of threat actors successfully acquired patient and provider data and leaked it when LifeStance didn&amp;#8217;t meet their demands. On December 2, HaveIBeenPwned added an incident to its site after...
+
+// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,217 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/02/lifestance-health-confirms-security-incident-investigating-scope/</description>
+      <guid isPermaLink="false">obsidian-lake:item:05e41f4bfc660e06</guid>
       <category>breach</category>
       <category>info</category>
-      <category>gov</category>
-      <category>therecord</category>
-      <pubDate>Tue, 01 Dec 2026 18:39:00 +0000</pubDate>
+      <category>healthcare</category>
+      <category>databreaches.net</category>
+      <pubDate>Thu, 03 Dec 2026 02:05:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Daixin starts to leak data from Florida hospice and home health care network breach (1)</title>
+      <link>https://databreaches.net/2026/12/02/daixin-starts-to-leak-data-from-florida-hospice-and-home-health-care-network-breach/</link>
+      <description>On November 16, the Daixin ransomware group added Trustbridge and Empath Health to its dedicated leak site. Together, the entities form Florida&amp;#8217;s largest non-profit hospice network and offer hospice care, home health care, palliative care, grief support, Programs of All-Inclusive Care for the Elderly (PACE), adult day services, and specialized dementia programs.  DataBreaches emailed Daixin...
+
+// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Ransomware // Records (est.): 8,217 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/02/daixin-starts-to-leak-data-from-florida-hospice-and-home-health-care-network-breach/</description>
+      <guid isPermaLink="false">obsidian-lake:item:cbddaaf2e2c9fad7</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>healthcare</category>
+      <category>databreaches.net</category>
+      <pubDate>Thu, 03 Dec 2026 03:05:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · HIGH] LifeStance Health Investigating Cyberattack as Attacker Leaks 2 Million Patient Records</title>
+      <link>https://www.hipaajournal.com/lifestance-health-investigating-cyberattack-data-breach/</link>
+      <description>&lt;p&gt;LifeStance Health, a provider of telehealth and in-person mental and behavioral health services in 35 U.S. states, has notified patients [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/lifestance-health-investigating-cyberattack-data-breach/"&gt;LifeStance Health Investigating Cyberattack as Attacker Leaks 2 Million Patient Records&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: high // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 2,000,000 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/lifestance-health-investigating-cyberattack-data-breach/</description>
+      <guid isPermaLink="false">obsidian-lake:item:85a9a6e5c1c413c1</guid>
+      <category>breach</category>
+      <category>high</category>
+      <category>healthcare</category>
+      <category>hipaajournal</category>
+      <pubDate>Thu, 03 Dec 2026 15:31:40 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 08:52:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:45:01 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -218,34 +218,6 @@
       <pubDate>Mon, 19 Oct 2026 13:48:56 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] Boston Scientific Notifies Individuals About May 2026 Vishing Incident</title>
-      <link>https://www.hipaajournal.com/boston-scientific-vishing-incident/</link>
-      <description>&lt;p&gt;The Massachusetts-based biotechnology and biomedical engineering firm Boston Scientific has started mailing notification letters to individuals whose personal information was compromised [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/boston-scientific-vishing-incident/"&gt;Boston Scientific Notifies Individuals About May 2026 Vishing Incident&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Phishing / social eng. // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/boston-scientific-vishing-incident/</description>
-      <guid isPermaLink="false">obsidian-lake:item:894c2deebbf6af2d</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Mon, 30 Nov 2026 09:45:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] Doctors Imaging Group Settles Class Action Lawsuit Over 2024 Data Breach</title>
-      <link>https://www.hipaajournal.com/doctors-imaging-group-data-breach-settlement/</link>
-      <description>&lt;p&gt;A settlement has been negotiated to resolve a consolidated class action lawsuit against the Florida radiology group practice Doctors Imaging [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/doctors-imaging-group-data-breach-settlement/"&gt;Doctors Imaging Group Settles Class Action Lawsuit Over 2024 Data Breach&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/doctors-imaging-group-data-breach-settlement/</description>
-      <guid isPermaLink="false">obsidian-lake:item:04c03771a7b0c52e</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Mon, 30 Nov 2026 10:05:36 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · CRITICAL] Quantum Health Ransomware Suspects Arrested in Ukraine</title>
       <link>https://www.hipaajournal.com/quantum-health-ransomware-attack-suspects-arrested/</link>
       <description>&lt;p&gt;Ukrainian authorities have arrested four suspected key members of an international ransomware group that extorted more than $40 million from [&amp;#8230;]&lt;/p&gt;
@@ -315,45 +287,6 @@
       <pubDate>Wed, 02 Dec 2026 15:17:48 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · CRITICAL] Lawmakers Probe Data Security at ID Verification Firms</title>
-      <link>https://databreaches.net/2026/12/02/lawmakers-probe-data-security-at-id-verification-firms/</link>
-      <description>Brian Krebs reports: Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two...
-
-// Category: breach // Severity: critical // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 153,000,000 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/02/lawmakers-probe-data-security-at-id-verification-firms/</description>
-      <guid isPermaLink="false">obsidian-lake:item:d19ee589660f89bd</guid>
-      <category>breach</category>
-      <category>critical</category>
-      <category>other</category>
-      <category>databreaches.net</category>
-      <pubDate>Wed, 02 Dec 2026 22:03:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] LifeStance Health Confirms Security Incident, Investigating Scope (1)</title>
-      <link>https://databreaches.net/2026/12/02/lifestance-health-confirms-security-incident-investigating-scope/</link>
-      <description>LifeStance Health is a U.S. mental and behavioral healthcare provider offering both in-person and telehealth outpatient services in 35 states. Available evidence suggests a new group of threat actors successfully acquired patient and provider data and leaked it when LifeStance didn&amp;#8217;t meet their demands. On December 2, HaveIBeenPwned added an incident to its site after...
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,217 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/02/lifestance-health-confirms-security-incident-investigating-scope/</description>
-      <guid isPermaLink="false">obsidian-lake:item:05e41f4bfc660e06</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>databreaches.net</category>
-      <pubDate>Thu, 03 Dec 2026 02:05:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] Daixin starts to leak data from Florida hospice and home health care network breach (1)</title>
-      <link>https://databreaches.net/2026/12/02/daixin-starts-to-leak-data-from-florida-hospice-and-home-health-care-network-breach/</link>
-      <description>On November 16, the Daixin ransomware group added Trustbridge and Empath Health to its dedicated leak site. Together, the entities form Florida&amp;#8217;s largest non-profit hospice network and offer hospice care, home health care, palliative care, grief support, Programs of All-Inclusive Care for the Elderly (PACE), adult day services, and specialized dementia programs.  DataBreaches emailed Daixin...
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Ransomware // Records (est.): 8,217 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/02/daixin-starts-to-leak-data-from-florida-hospice-and-home-health-care-network-breach/</description>
-      <guid isPermaLink="false">obsidian-lake:item:cbddaaf2e2c9fad7</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>databreaches.net</category>
-      <pubDate>Thu, 03 Dec 2026 03:05:09 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · HIGH] LifeStance Health Investigating Cyberattack as Attacker Leaks 2 Million Patient Records</title>
       <link>https://www.hipaajournal.com/lifestance-health-investigating-cyberattack-data-breach/</link>
       <description>&lt;p&gt;LifeStance Health, a provider of telehealth and in-person mental and behavioral health services in 35 U.S. states, has notified patients [&amp;#8230;]&lt;/p&gt;
@@ -379,6 +312,32 @@
       <category>healthcare</category>
       <category>databreaches.net</category>
       <pubDate>Thu, 03 Dec 2026 21:16:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Iran-linked hackers steal US inmate data across multiple states, send bomb threats to jails</title>
+      <link>https://databreaches.net/2026/12/04/iran-linked-hackers-steal-us-inmate-data-across-multiple-states-send-bomb-threats-to-jails/</link>
+      <description>Reuters reports: An Iran-linked hacking group with a history of targeting US organizations stole data about inmates in several states and used their computer tablets to send bomb threats to multiple jails, according to the group, interviews with jail officials and a review of the stolen data. The group, which calls itself Handala Team, claimed...
+
+// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/04/iran-linked-hackers-steal-us-inmate-data-across-multiple-states-send-bomb-threats-to-jails/</description>
+      <guid isPermaLink="false">obsidian-lake:item:4e9126d29b3d67e5</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>other</category>
+      <category>databreaches.net</category>
+      <pubDate>Fri, 04 Dec 2026 14:26:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Texas investigating cyberattack on state environmental agency</title>
+      <link>https://therecord.media/texas-cyberattack-environmental-outage</link>
+      <description>Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices.
+
+// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/texas-cyberattack-environmental-outage</description>
+      <guid isPermaLink="false">obsidian-lake:item:a16a22d0776552f0</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>other</category>
+      <category>therecord</category>
+      <pubDate>Fri, 04 Dec 2026 15:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 15:39:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:52:44 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -366,6 +366,19 @@
       <category>healthcare</category>
       <category>hipaajournal</category>
       <pubDate>Thu, 03 Dec 2026 15:31:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] HHS’ Office for Civil Rights Settles Ransomware Investigation of Electrostim Medical Services, Inc.</title>
+      <link>https://databreaches.net/2026/12/03/hhs-office-for-civil-rights-settles-ransomware-investigation-of-electrostim-medical-services-inc/</link>
+      <description>NOTE: This settlement marks OCR’s 23rd ransomware enforcement action. The enforcement action is based solely on the entity&amp;#8217;s failure to conduct an accurate and thorough risk analysis. The resolution agreement does not mention whether the data were ever leaked by AlphV (aka BlackCat) or whether there was any reported and concrete harm or injury to...
+
+// Category: breach // Severity: info // Sector: healthcare // Actor: AlphV // Vector: Ransomware // Records (est.): 8,217 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/03/hhs-office-for-civil-rights-settles-ransomware-investigation-of-electrostim-medical-services-inc/</description>
+      <guid isPermaLink="false">obsidian-lake:item:66d6248c2f0885f6</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>healthcare</category>
+      <category>databreaches.net</category>
+      <pubDate>Thu, 03 Dec 2026 21:16:13 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 17:45:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:41:34 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -218,20 +218,6 @@
       <pubDate>Mon, 19 Oct 2026 13:48:56 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · CRITICAL] Quantum Health Ransomware Suspects Arrested in Ukraine</title>
-      <link>https://www.hipaajournal.com/quantum-health-ransomware-attack-suspects-arrested/</link>
-      <description>&lt;p&gt;Ukrainian authorities have arrested four suspected key members of an international ransomware group that extorted more than $40 million from [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/quantum-health-ransomware-attack-suspects-arrested/"&gt;Quantum Health Ransomware Suspects Arrested in Ukraine&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: critical // Sector: healthcare // Actor: Unattributed // Vector: Ransomware // Records (est.): 40,000,000 // $ (est.): $40,000,000 // Source: hipaajournal // Original: https://www.hipaajournal.com/quantum-health-ransomware-attack-suspects-arrested/</description>
-      <guid isPermaLink="false">obsidian-lake:item:e4804730e10b871c</guid>
-      <category>breach</category>
-      <category>critical</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Tue, 01 Dec 2026 14:12:11 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] Exposed Rhysida Server Provides Detailed Insights into Healthcare Ransomware Attacks</title>
       <link>https://www.hipaajournal.com/exposed-rhysida-server-insights-healthcare-ransomware-attacks/</link>
       <description>&lt;p&gt;Analysis of an internet-exposed staging server used by a Rhysida ransomware affiliate shows that the affiliate used an open source [&amp;#8230;]&lt;/p&gt;
@@ -338,6 +324,20 @@
       <category>other</category>
       <category>therecord</category>
       <pubDate>Fri, 04 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Mid Michigan Medical Billing Service Settles Class Action Data Breach Lawsuit</title>
+      <link>https://www.hipaajournal.com/mid-michigan-medical-billing-service-data-breach-settlement/</link>
+      <description>&lt;p&gt;Mid Michigan Medical Billing Service has agreed to a settlement to resolve a consolidated class action lawsuit stemming from a [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/mid-michigan-medical-billing-service-data-breach-settlement/"&gt;Mid Michigan Medical Billing Service Settles Class Action Data Breach Lawsuit&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/mid-michigan-medical-billing-service-data-breach-settlement/</description>
+      <guid isPermaLink="false">obsidian-lake:item:b73c11cb82cb9b78</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>healthcare</category>
+      <category>hipaajournal</category>
+      <pubDate>Fri, 04 Dec 2026 17:56:35 +0000</pubDate>
     </item>
   </channel>
 </rss>

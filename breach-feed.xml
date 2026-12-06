@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:53:11 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 22:39:10 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -325,6 +325,19 @@
       <category>healthcare</category>
       <category>databreaches.net</category>
       <pubDate>Sat, 05 Dec 2026 22:03:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] FBI urges automated defenses against AI-powered cyberattacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/</link>
+      <description>The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]
+
+// Category: breach // Severity: info // Sector: gov // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: bleepingcomputer // Original: https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/</description>
+      <guid isPermaLink="false">obsidian-lake:item:af6bbfa027ecd5ce</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>gov</category>
+      <category>bleepingcomputer</category>
+      <pubDate>Sun, 06 Dec 2026 17:23:14 +0000</pubDate>
     </item>
   </channel>
 </rss>

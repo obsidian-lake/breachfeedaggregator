@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 06:10:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:53:11 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -285,19 +285,6 @@
       <category>healthcare</category>
       <category>hipaajournal</category>
       <pubDate>Thu, 03 Dec 2026 15:31:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] Iran-linked hackers steal US inmate data across multiple states, send bomb threats to jails</title>
-      <link>https://databreaches.net/2026/12/04/iran-linked-hackers-steal-us-inmate-data-across-multiple-states-send-bomb-threats-to-jails/</link>
-      <description>Reuters reports: An Iran-linked hacking group with a history of targeting US organizations stole data about inmates in several states and used their computer tablets to send bomb threats to multiple jails, according to the group, interviews with jail officials and a review of the stolen data. The group, which calls itself Handala Team, claimed...
-
-// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/04/iran-linked-hackers-steal-us-inmate-data-across-multiple-states-send-bomb-threats-to-jails/</description>
-      <guid isPermaLink="false">obsidian-lake:item:4e9126d29b3d67e5</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>other</category>
-      <category>databreaches.net</category>
-      <pubDate>Fri, 04 Dec 2026 14:26:01 +0000</pubDate>
     </item>
     <item>
       <title>[BREACH · INFO] Texas investigating cyberattack on state environmental agency</title>

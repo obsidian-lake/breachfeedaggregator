@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 04:01:42 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:58:34 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -218,34 +218,6 @@
       <pubDate>Mon, 19 Oct 2026 13:48:56 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] Exposed Rhysida Server Provides Detailed Insights into Healthcare Ransomware Attacks</title>
-      <link>https://www.hipaajournal.com/exposed-rhysida-server-insights-healthcare-ransomware-attacks/</link>
-      <description>&lt;p&gt;Analysis of an internet-exposed staging server used by a Rhysida ransomware affiliate shows that the affiliate used an open source [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/exposed-rhysida-server-insights-healthcare-ransomware-attacks/"&gt;Exposed Rhysida Server Provides Detailed Insights into Healthcare Ransomware Attacks&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Rhysida // Vector: Ransomware // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/exposed-rhysida-server-insights-healthcare-ransomware-attacks/</description>
-      <guid isPermaLink="false">obsidian-lake:item:2805171eb342e621</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Tue, 01 Dec 2026 14:56:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] Ransomware Groups Attack Medical Practices in California, Alabama, and North Carolina</title>
-      <link>https://www.hipaajournal.com/ransomware-valley-health-team-new-century-opthalmology-internal-medicine-cullman/</link>
-      <description>&lt;p&gt;Valley Health Team in California, New Century Ophthalmology in North Carolina, and Internal Medicine and Pediatrics of Cullman in Alabama [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/ransomware-valley-health-team-new-century-opthalmology-internal-medicine-cullman/"&gt;Ransomware Groups Attack Medical Practices in California, Alabama, and North Carolina&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Ransomware // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/ransomware-valley-health-team-new-century-opthalmology-internal-medicine-cullman/</description>
-      <guid isPermaLink="false">obsidian-lake:item:f8e06ef78c780b3c</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Tue, 01 Dec 2026 17:25:04 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · CRITICAL] Proliance Surgeons Discloses Cybersecurity Incident Affecting 1.69M Patients</title>
       <link>https://www.hipaajournal.com/proliance-surgeons-data-breach/</link>
       <description>&lt;p&gt;Proliance Surgeons, a Seattle-based independent group of specialists and surgeons that provides surgical and nonsurgical treatments to patients in Washington [&amp;#8230;]&lt;/p&gt;
@@ -287,19 +259,6 @@
       <pubDate>Thu, 03 Dec 2026 15:31:40 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] Texas investigating cyberattack on state environmental agency</title>
-      <link>https://therecord.media/texas-cyberattack-environmental-outage</link>
-      <description>Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices.
-
-// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/texas-cyberattack-environmental-outage</description>
-      <guid isPermaLink="false">obsidian-lake:item:a16a22d0776552f0</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>other</category>
-      <category>therecord</category>
-      <pubDate>Fri, 04 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] Mid Michigan Medical Billing Service Settles Class Action Data Breach Lawsuit</title>
       <link>https://www.hipaajournal.com/mid-michigan-medical-billing-service-data-breach-settlement/</link>
       <description>&lt;p&gt;Mid Michigan Medical Billing Service has agreed to a settlement to resolve a consolidated class action lawsuit stemming from a [&amp;#8230;]&lt;/p&gt;
@@ -314,19 +273,6 @@
       <pubDate>Fri, 04 Dec 2026 17:56:35 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · MEDIUM] Empath Health Remains Silent After Daixin Leaks 191,000 Purported Patient Records</title>
-      <link>https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/</link>
-      <description>Florida hospice giant Empath Health remained silent this week after the Daixin cybercrime group published data containing 191,000 purported patient records—a figure verified through an independent review of the leaked files. Trustbridge and Empath Health (now collectively known as Empath Health) comprise Florida’s largest non-profit hospice network. In addition to offering hospice care, they provide palliative...
-
-// Category: breach // Severity: medium // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 191,000 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/</description>
-      <guid isPermaLink="false">obsidian-lake:item:930b17f0e22dbeb3</guid>
-      <category>breach</category>
-      <category>medium</category>
-      <category>healthcare</category>
-      <category>databreaches.net</category>
-      <pubDate>Sat, 05 Dec 2026 22:03:13 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] FBI urges automated defenses against AI-powered cyberattacks</title>
       <link>https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/</link>
       <description>The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]
@@ -338,6 +284,20 @@
       <category>gov</category>
       <category>bleepingcomputer</category>
       <pubDate>Sun, 06 Dec 2026 17:23:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] US Power Giant NRG Reveals Customer Data Theft</title>
+      <link>https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/</link>
+      <description>&lt;p&gt;The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/"&gt;US Power Giant NRG Reveals Customer Data Theft&lt;/a&gt; appeared first on &lt;a href="https://www.securityweek.com"&gt;SecurityWeek&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: info // Sector: other // Actor: LockBit // Vector: Ransomware // Records (est.): 0 // $ (est.): $0 // Source: securityweek // Original: https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/</description>
+      <guid isPermaLink="false">obsidian-lake:item:cc0f4df9d5b15534</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>other</category>
+      <category>securityweek</category>
+      <pubDate>Mon, 07 Dec 2026 12:49:10 +0000</pubDate>
     </item>
   </channel>
 </rss>

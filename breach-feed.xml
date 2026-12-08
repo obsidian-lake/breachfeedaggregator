@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:55:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:17:22 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -218,20 +218,6 @@
       <pubDate>Mon, 19 Oct 2026 13:48:56 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · CRITICAL] Proliance Surgeons Discloses Cybersecurity Incident Affecting 1.69M Patients</title>
-      <link>https://www.hipaajournal.com/proliance-surgeons-data-breach/</link>
-      <description>&lt;p&gt;Proliance Surgeons, a Seattle-based independent group of specialists and surgeons that provides surgical and nonsurgical treatments to patients in Washington [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/proliance-surgeons-data-breach/"&gt;Proliance Surgeons Discloses Cybersecurity Incident Affecting 1.69M Patients&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: critical // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 1,690,000 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/proliance-surgeons-data-breach/</description>
-      <guid isPermaLink="false">obsidian-lake:item:8ebd3343ac2828db</guid>
-      <category>breach</category>
-      <category>critical</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Wed, 02 Dec 2026 14:27:46 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · CRITICAL] Lawmakers Probe Data Security at ID Verification Firms</title>
       <link>https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/</link>
       <description>Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.
@@ -273,44 +259,70 @@
       <pubDate>Fri, 04 Dec 2026 17:56:35 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] FBI urges automated defenses against AI-powered cyberattacks</title>
-      <link>https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/</link>
-      <description>The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]
-
-// Category: breach // Severity: info // Sector: gov // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: bleepingcomputer // Original: https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/</description>
-      <guid isPermaLink="false">obsidian-lake:item:af6bbfa027ecd5ce</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>gov</category>
-      <category>bleepingcomputer</category>
-      <pubDate>Sun, 06 Dec 2026 17:23:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] US Power Giant NRG Reveals Customer Data Theft</title>
-      <link>https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/</link>
-      <description>&lt;p&gt;The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/"&gt;US Power Giant NRG Reveals Customer Data Theft&lt;/a&gt; appeared first on &lt;a href="https://www.securityweek.com"&gt;SecurityWeek&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: info // Sector: other // Actor: LockBit // Vector: Ransomware // Records (est.): 0 // $ (est.): $0 // Source: securityweek // Original: https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/</description>
-      <guid isPermaLink="false">obsidian-lake:item:cc0f4df9d5b15534</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>other</category>
-      <category>securityweek</category>
-      <pubDate>Mon, 07 Dec 2026 12:49:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] RedWire: a new group that has been hitting health systems</title>
+      <title>[BREACH · INFO] RedWire: a new group that has been hitting health systems (1)</title>
       <link>https://databreaches.net/2026/12/07/redwire-a-new-group-that-has-been-hitting-health-systems/</link>
       <description>RedWire is a new group that emerged this month. Although we have no idea how many victims may have paid them, we can see that they hit at least five entities in the U.S. healthcare sector. Data from three of the five have already been leaked. But what is RedWire doing, and how are they...
 
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/07/redwire-a-new-group-that-has-been-hitting-health-systems/</description>
+// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 1 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/07/redwire-a-new-group-that-has-been-hitting-health-systems/</description>
       <guid isPermaLink="false">obsidian-lake:item:75cb6b0a6cb018df</guid>
       <category>breach</category>
       <category>info</category>
       <category>healthcare</category>
       <category>databreaches.net</category>
       <pubDate>Mon, 07 Dec 2026 17:12:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · CRITICAL] Imaging services remain suspended 5 weeks after cyber ‘incident’ at Monadnock Community Hospital</title>
+      <link>https://databreaches.net/2026/12/08/imaging-services-remain-suspended-5-weeks-after-cyber-incident-at-monadnock-community-hospital/</link>
+      <description>Hannah Murphy reports: Monadnock Community Hospital is continuing to suspend outpatient radiology and laboratory services as it works to restore information technology systems following a &amp;#8220;cyber incident&amp;#8221; that has disrupted operations for more than a month now. In a Dec. 6 update, the Peterborough, New Hampshire-based hospital said it is making progress in restoring its...
+
+// Category: breach // Severity: critical // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,221 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/08/imaging-services-remain-suspended-5-weeks-after-cyber-incident-at-monadnock-community-hospital/</description>
+      <guid isPermaLink="false">obsidian-lake:item:6bb79a7a08532a54</guid>
+      <category>breach</category>
+      <category>critical</category>
+      <category>healthcare</category>
+      <category>databreaches.net</category>
+      <pubDate>Tue, 08 Dec 2026 12:34:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Study Reveals Patient Data Is Being Exposed to Unauthorized AI Agents</title>
+      <link>https://www.hipaajournal.com/ai-agents-healthcare-security/</link>
+      <description>&lt;p&gt;A recent cross-sector study shows that artificial intelligence (AI) agents are being deployed faster than they can be secured and [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/ai-agents-healthcare-security/"&gt;Study Reveals Patient Data Is Being Exposed to Unauthorized AI Agents&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/ai-agents-healthcare-security/</description>
+      <guid isPermaLink="false">obsidian-lake:item:f5676b6627469ce4</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>healthcare</category>
+      <category>hipaajournal</category>
+      <pubDate>Tue, 08 Dec 2026 14:24:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] NYC pension fund says vendor incident exposed member data</title>
+      <link>https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data</link>
+      <description>NYCERS, the largest municipal public employee retirement system in the U.S., confirmed claims made over the weekend by a ransomware gang.
+
+// Category: breach // Severity: info // Sector: gov // Actor: Unattributed // Vector: Ransomware // Records (est.): 0 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data</description>
+      <guid isPermaLink="false">obsidian-lake:item:d87fe05e77143690</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>gov</category>
+      <category>therecord</category>
+      <pubDate>Tue, 08 Dec 2026 14:41:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack</title>
+      <link>https://therecord.media/agco-agriculture-company-ptx-hacked</link>
+      <description>Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx — its flagship smart farming and autonomous system — since November.
+
+// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/agco-agriculture-company-ptx-hacked</description>
+      <guid isPermaLink="false">obsidian-lake:item:96005a4e359cd3ac</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>other</category>
+      <category>therecord</category>
+      <pubDate>Tue, 08 Dec 2026 15:45:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

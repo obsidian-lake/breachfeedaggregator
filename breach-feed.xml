@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 15:58:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:55:25 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -298,6 +298,19 @@
       <category>other</category>
       <category>securityweek</category>
       <pubDate>Mon, 07 Dec 2026 12:49:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] RedWire: a new group that has been hitting health systems</title>
+      <link>https://databreaches.net/2026/12/07/redwire-a-new-group-that-has-been-hitting-health-systems/</link>
+      <description>RedWire is a new group that emerged this month. Although we have no idea how many victims may have paid them, we can see that they hit at least five entities in the U.S. healthcare sector. Data from three of the five have already been leaked. But what is RedWire doing, and how are they...
+
+// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/07/redwire-a-new-group-that-has-been-hitting-health-systems/</description>
+      <guid isPermaLink="false">obsidian-lake:item:75cb6b0a6cb018df</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>healthcare</category>
+      <category>databreaches.net</category>
+      <pubDate>Mon, 07 Dec 2026 17:12:54 +0000</pubDate>
     </item>
   </channel>
 </rss>

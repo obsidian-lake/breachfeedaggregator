@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 16:17:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:00:13 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -297,19 +297,6 @@
       <category>healthcare</category>
       <category>hipaajournal</category>
       <pubDate>Tue, 08 Dec 2026 14:24:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] NYC pension fund says vendor incident exposed member data</title>
-      <link>https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data</link>
-      <description>NYCERS, the largest municipal public employee retirement system in the U.S., confirmed claims made over the weekend by a ransomware gang.
-
-// Category: breach // Severity: info // Sector: gov // Actor: Unattributed // Vector: Ransomware // Records (est.): 0 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data</description>
-      <guid isPermaLink="false">obsidian-lake:item:d87fe05e77143690</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>gov</category>
-      <category>therecord</category>
-      <pubDate>Tue, 08 Dec 2026 14:41:00 +0000</pubDate>
     </item>
     <item>
       <title>[BREACH · INFO] Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack</title>

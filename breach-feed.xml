@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:40:12 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:31:14 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -231,20 +231,6 @@
       <pubDate>Wed, 02 Dec 2026 15:17:48 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · HIGH] LifeStance Health Investigating Cyberattack as Attacker Leaks 2 Million Patient Records</title>
-      <link>https://www.hipaajournal.com/lifestance-health-investigating-cyberattack-data-breach/</link>
-      <description>&lt;p&gt;LifeStance Health, a provider of telehealth and in-person mental and behavioral health services in 35 U.S. states, has notified patients [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/lifestance-health-investigating-cyberattack-data-breach/"&gt;LifeStance Health Investigating Cyberattack as Attacker Leaks 2 Million Patient Records&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: high // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 2,000,000 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/lifestance-health-investigating-cyberattack-data-breach/</description>
-      <guid isPermaLink="false">obsidian-lake:item:85a9a6e5c1c413c1</guid>
-      <category>breach</category>
-      <category>high</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Thu, 03 Dec 2026 15:31:40 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] Mid Michigan Medical Billing Service Settles Class Action Data Breach Lawsuit</title>
       <link>https://www.hipaajournal.com/mid-michigan-medical-billing-service-data-breach-settlement/</link>
       <description>&lt;p&gt;Mid Michigan Medical Billing Service has agreed to a settlement to resolve a consolidated class action lawsuit stemming from a [&amp;#8230;]&lt;/p&gt;
@@ -259,32 +245,6 @@
       <pubDate>Fri, 04 Dec 2026 17:56:35 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] RedWire: a new group that has been hitting health systems (1)</title>
-      <link>https://databreaches.net/2026/12/07/redwire-a-new-group-that-has-been-hitting-health-systems/</link>
-      <description>RedWire is a new group that emerged this month. Although we have no idea how many victims may have paid them, we can see that they hit at least five entities in the U.S. healthcare sector. Data from three of the five have already been leaked. But what is RedWire doing, and how are they...
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 1 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/07/redwire-a-new-group-that-has-been-hitting-health-systems/</description>
-      <guid isPermaLink="false">obsidian-lake:item:75cb6b0a6cb018df</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>databreaches.net</category>
-      <pubDate>Mon, 07 Dec 2026 17:12:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · CRITICAL] Imaging services remain suspended 5 weeks after cyber ‘incident’ at Monadnock Community Hospital</title>
-      <link>https://databreaches.net/2026/12/08/imaging-services-remain-suspended-5-weeks-after-cyber-incident-at-monadnock-community-hospital/</link>
-      <description>Hannah Murphy reports: Monadnock Community Hospital is continuing to suspend outpatient radiology and laboratory services as it works to restore information technology systems following a &amp;#8220;cyber incident&amp;#8221; that has disrupted operations for more than a month now. In a Dec. 6 update, the Peterborough, New Hampshire-based hospital said it is making progress in restoring its...
-
-// Category: breach // Severity: critical // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,221 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/08/imaging-services-remain-suspended-5-weeks-after-cyber-incident-at-monadnock-community-hospital/</description>
-      <guid isPermaLink="false">obsidian-lake:item:6bb79a7a08532a54</guid>
-      <category>breach</category>
-      <category>critical</category>
-      <category>healthcare</category>
-      <category>databreaches.net</category>
-      <pubDate>Tue, 08 Dec 2026 12:34:12 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] Study Reveals Patient Data Is Being Exposed to Unauthorized AI Agents</title>
       <link>https://www.hipaajournal.com/ai-agents-healthcare-security/</link>
       <description>&lt;p&gt;A recent cross-sector study shows that artificial intelligence (AI) agents are being deployed faster than they can be secured and [&amp;#8230;]&lt;/p&gt;
@@ -297,6 +257,86 @@
       <category>healthcare</category>
       <category>hipaajournal</category>
       <pubDate>Tue, 08 Dec 2026 14:24:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Cyber incident blocks new prescriptions at Waianae Coast Comprehensive Health Center in Hawaii</title>
+      <link>https://databreaches.net/2026/12/09/cyber-incident-blocks-new-prescriptions-at-waianae-coast-comprehensive-health-center-in-hawaii/</link>
+      <description>DysruptionHub reports: Waianae Coast Comprehensive Health Center in Hawaii said Tuesday afternoon it could no longer issue new prescriptions because of a cyber incident. Hours earlier, the center reported an outage affecting all its phone and computer systems. Its clinics and emergency department stayed open, but it warned patients to expect longer waits and difficulty...
+
+// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/09/cyber-incident-blocks-new-prescriptions-at-waianae-coast-comprehensive-health-center-in-hawaii/</description>
+      <guid isPermaLink="false">obsidian-lake:item:dfb86508ab0d6409</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>healthcare</category>
+      <category>databreaches.net</category>
+      <pubDate>Wed, 09 Dec 2026 14:52:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] What Social Engineering Attacks in 2026 Taught Us About Identity Security</title>
+      <link>https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/</link>
+      <description>Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]
+
+// Category: breach // Severity: info // Sector: tech // Actor: Unattributed // Vector: Phishing / social eng. // Records (est.): 2,026 // $ (est.): $0 // Source: bleepingcomputer // Original: https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/</description>
+      <guid isPermaLink="false">obsidian-lake:item:3d7622148349e9e1</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>tech</category>
+      <category>bleepingcomputer</category>
+      <pubDate>Wed, 09 Dec 2026 15:01:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · CRITICAL] UIC College of Medicine, Hoag Hospital Among Latest Healthcare Data Breach Victims</title>
+      <link>https://www.hipaajournal.com/uic-college-medicine-hoag-hospital-data-breaches/</link>
+      <description>&lt;p&gt;Patient information has been compromised in cybersecurity incidents at the University of Illinois Chicago, Hoag Memorial Hospital Presbyterian, Margaret Mary [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/uic-college-medicine-hoag-hospital-data-breaches/"&gt;UIC College of Medicine, Hoag Hospital Among Latest Healthcare Data Breach Victims&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: critical // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/uic-college-medicine-hoag-hospital-data-breaches/</description>
+      <guid isPermaLink="false">obsidian-lake:item:c0bb163d3dd9a87b</guid>
+      <category>breach</category>
+      <category>critical</category>
+      <category>healthcare</category>
+      <category>hipaajournal</category>
+      <pubDate>Wed, 09 Dec 2026 15:26:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Medstreaming Settles Class Action Data Breach Lawsuit</title>
+      <link>https://www.hipaajournal.com/medstreaming-data-breach-settlement/</link>
+      <description>&lt;p&gt;Picis Clinical Solutions, Inc., doing business as Medstreaming, has agreed to settle a class action lawsuit stemming from a May [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/medstreaming-data-breach-settlement/"&gt;Medstreaming Settles Class Action Data Breach Lawsuit&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/medstreaming-data-breach-settlement/</description>
+      <guid isPermaLink="false">obsidian-lake:item:b1c74b9ba8ce5efc</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>healthcare</category>
+      <category>hipaajournal</category>
+      <pubDate>Wed, 09 Dec 2026 16:03:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] International Bank of Commerce says hackers stole customer data before extortion threat</title>
+      <link>https://therecord.media/texas-bank-cyberattack-ransomware</link>
+      <description>The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident in November.
+
+// Category: breach // Severity: info // Sector: finance // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/texas-bank-cyberattack-ransomware</description>
+      <guid isPermaLink="false">obsidian-lake:item:ccc788a835788dd5</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>finance</category>
+      <category>therecord</category>
+      <pubDate>Wed, 09 Dec 2026 17:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · CRITICAL] Kansas attorney general settles data breach lawsuit with Baker University for $50,000</title>
+      <link>https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/</link>
+      <description>Tim Carpenter reports: Attorney General Kris Kobach said Wednesday a lawsuit against Baker University for unreasonably delaying notice of a 2024 ransomware attack affecting more than 34,000 people has been settled for a minimum penalty of $50,000. Kobach said the sanction could grow to $75,000 if a court found the Baldwin City college failed to...
+
+// Category: breach // Severity: critical // Sector: education // Actor: Unattributed // Vector: Ransomware // Records (est.): 50,000,000 // $ (est.): $50,000,000 // Source: databreaches.net // Original: https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/</description>
+      <guid isPermaLink="false">obsidian-lake:item:e27f51f671b8432b</guid>
+      <category>breach</category>
+      <category>critical</category>
+      <category>education</category>
+      <category>databreaches.net</category>
+      <pubDate>Wed, 09 Dec 2026 20:32:40 +0000</pubDate>
     </item>
   </channel>
 </rss>

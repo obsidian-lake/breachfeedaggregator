@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 05:31:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:03:12 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -272,19 +272,6 @@
       <pubDate>Wed, 09 Dec 2026 14:52:23 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] What Social Engineering Attacks in 2026 Taught Us About Identity Security</title>
-      <link>https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/</link>
-      <description>Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]
-
-// Category: breach // Severity: info // Sector: tech // Actor: Unattributed // Vector: Phishing / social eng. // Records (est.): 2,026 // $ (est.): $0 // Source: bleepingcomputer // Original: https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/</description>
-      <guid isPermaLink="false">obsidian-lake:item:3d7622148349e9e1</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>tech</category>
-      <category>bleepingcomputer</category>
-      <pubDate>Wed, 09 Dec 2026 15:01:11 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · CRITICAL] UIC College of Medicine, Hoag Hospital Among Latest Healthcare Data Breach Victims</title>
       <link>https://www.hipaajournal.com/uic-college-medicine-hoag-hospital-data-breaches/</link>
       <description>&lt;p&gt;Patient information has been compromised in cybersecurity incidents at the University of Illinois Chicago, Hoag Memorial Hospital Presbyterian, Margaret Mary [&amp;#8230;]&lt;/p&gt;
@@ -313,19 +300,6 @@
       <pubDate>Wed, 09 Dec 2026 16:03:27 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] International Bank of Commerce says hackers stole customer data before extortion threat</title>
-      <link>https://therecord.media/texas-bank-cyberattack-ransomware</link>
-      <description>The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident in November.
-
-// Category: breach // Severity: info // Sector: finance // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/texas-bank-cyberattack-ransomware</description>
-      <guid isPermaLink="false">obsidian-lake:item:ccc788a835788dd5</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>finance</category>
-      <category>therecord</category>
-      <pubDate>Wed, 09 Dec 2026 17:30:00 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · CRITICAL] Kansas attorney general settles data breach lawsuit with Baker University for $50,000</title>
       <link>https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/</link>
       <description>Tim Carpenter reports: Attorney General Kris Kobach said Wednesday a lawsuit against Baker University for unreasonably delaying notice of a 2024 ransomware attack affecting more than 34,000 people has been settled for a minimum penalty of $50,000. Kobach said the sanction could grow to $75,000 if a court found the Baldwin City college failed to...
@@ -337,6 +311,45 @@
       <category>education</category>
       <category>databreaches.net</category>
       <pubDate>Wed, 09 Dec 2026 20:32:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Texas, Maryland confirm cyber incidents as unemployment sites go dark</title>
+      <link>https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/</link>
+      <description>The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]
+
+// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 17 // $ (est.): $0 // Source: bleepingcomputer // Original: https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/</description>
+      <guid isPermaLink="false">obsidian-lake:item:081b0cf5ae6e8a5a</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>other</category>
+      <category>bleepingcomputer</category>
+      <pubDate>Thu, 10 Dec 2026 08:01:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · MEDIUM] At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says</title>
+      <link>https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/</link>
+      <description>Dustin Volz reports: A recent hack of the F.B.I. compromised personal data belonging to at least 100,000 people and extends far beyond current and former employees of the law-enforcement agency to include security clearance information about federal judges, congressional staff and White House officials, according to a senior Democratic lawmaker. Such a figure, disclosed in...
+
+// Category: breach // Severity: medium // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 100,000 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/</description>
+      <guid isPermaLink="false">obsidian-lake:item:5a37305907cbc11f</guid>
+      <category>breach</category>
+      <category>medium</category>
+      <category>other</category>
+      <category>databreaches.net</category>
+      <pubDate>Thu, 10 Dec 2026 13:55:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · MEDIUM] ShinyHunters FBI breach exposed sensitive data of at least 100,000 people</title>
+      <link>https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/</link>
+      <description>The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]
+
+// Category: breach // Severity: medium // Sector: other // Actor: ShinyHunters // Vector: Under investigation // Records (est.): 100,000 // $ (est.): $0 // Source: bleepingcomputer // Original: https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/</description>
+      <guid isPermaLink="false">obsidian-lake:item:a5106e5cf59764cc</guid>
+      <category>breach</category>
+      <category>medium</category>
+      <category>other</category>
+      <category>bleepingcomputer</category>
+      <pubDate>Thu, 10 Dec 2026 19:39:59 +0000</pubDate>
     </item>
   </channel>
 </rss>

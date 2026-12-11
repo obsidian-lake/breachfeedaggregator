@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 22:03:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:41:20 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -313,19 +313,6 @@
       <pubDate>Wed, 09 Dec 2026 20:32:40 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] Texas, Maryland confirm cyber incidents as unemployment sites go dark</title>
-      <link>https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/</link>
-      <description>The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]
-
-// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 17 // $ (est.): $0 // Source: bleepingcomputer // Original: https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/</description>
-      <guid isPermaLink="false">obsidian-lake:item:081b0cf5ae6e8a5a</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>other</category>
-      <category>bleepingcomputer</category>
-      <pubDate>Thu, 10 Dec 2026 08:01:11 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · MEDIUM] At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says</title>
       <link>https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/</link>
       <description>Dustin Volz reports: A recent hack of the F.B.I. compromised personal data belonging to at least 100,000 people and extends far beyond current and former employees of the law-enforcement agency to include security clearance information about federal judges, congressional staff and White House officials, according to a senior Democratic lawmaker. Such a figure, disclosed in...
@@ -350,6 +337,33 @@
       <category>other</category>
       <category>bleepingcomputer</category>
       <pubDate>Thu, 10 Dec 2026 19:39:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Hackers reportedly breach US Cyber Command, target Pentagon</title>
+      <link>https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/</link>
+      <description>Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]
+
+// Category: breach // Severity: info // Sector: gov // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: bleepingcomputer // Original: https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/</description>
+      <guid isPermaLink="false">obsidian-lake:item:f905860283a33988</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>gov</category>
+      <category>bleepingcomputer</category>
+      <pubDate>Fri, 11 Dec 2026 07:04:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · MEDIUM] Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says</title>
+      <link>https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/</link>
+      <description>&lt;p&gt;The information of White House personnel, federal judges and congressional staff was compromised.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/"&gt;Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says&lt;/a&gt; appeared first on &lt;a href="https://www.securityweek.com"&gt;SecurityWeek&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: medium // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 100,000 // $ (est.): $0 // Source: securityweek // Original: https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/</description>
+      <guid isPermaLink="false">obsidian-lake:item:54be1bb482b02e51</guid>
+      <category>breach</category>
+      <category>medium</category>
+      <category>other</category>
+      <category>securityweek</category>
+      <pubDate>Fri, 11 Dec 2026 08:15:39 +0000</pubDate>
     </item>
   </channel>
 </rss>

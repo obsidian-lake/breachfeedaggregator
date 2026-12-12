@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:41:20 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:17:00 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -231,20 +231,6 @@
       <pubDate>Wed, 02 Dec 2026 15:17:48 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] Mid Michigan Medical Billing Service Settles Class Action Data Breach Lawsuit</title>
-      <link>https://www.hipaajournal.com/mid-michigan-medical-billing-service-data-breach-settlement/</link>
-      <description>&lt;p&gt;Mid Michigan Medical Billing Service has agreed to a settlement to resolve a consolidated class action lawsuit stemming from a [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/mid-michigan-medical-billing-service-data-breach-settlement/"&gt;Mid Michigan Medical Billing Service Settles Class Action Data Breach Lawsuit&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/mid-michigan-medical-billing-service-data-breach-settlement/</description>
-      <guid isPermaLink="false">obsidian-lake:item:b73c11cb82cb9b78</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Fri, 04 Dec 2026 17:56:35 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] Study Reveals Patient Data Is Being Exposed to Unauthorized AI Agents</title>
       <link>https://www.hipaajournal.com/ai-agents-healthcare-security/</link>
       <description>&lt;p&gt;A recent cross-sector study shows that artificial intelligence (AI) agents are being deployed faster than they can be secured and [&amp;#8230;]&lt;/p&gt;
@@ -257,19 +243,6 @@
       <category>healthcare</category>
       <category>hipaajournal</category>
       <pubDate>Tue, 08 Dec 2026 14:24:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] Cyber incident blocks new prescriptions at Waianae Coast Comprehensive Health Center in Hawaii</title>
-      <link>https://databreaches.net/2026/12/09/cyber-incident-blocks-new-prescriptions-at-waianae-coast-comprehensive-health-center-in-hawaii/</link>
-      <description>DysruptionHub reports: Waianae Coast Comprehensive Health Center in Hawaii said Tuesday afternoon it could no longer issue new prescriptions because of a cyber incident. Hours earlier, the center reported an outage affecting all its phone and computer systems. Its clinics and emergency department stayed open, but it warned patients to expect longer waits and difficulty...
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/09/cyber-incident-blocks-new-prescriptions-at-waianae-coast-comprehensive-health-center-in-hawaii/</description>
-      <guid isPermaLink="false">obsidian-lake:item:dfb86508ab0d6409</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>databreaches.net</category>
-      <pubDate>Wed, 09 Dec 2026 14:52:23 +0000</pubDate>
     </item>
     <item>
       <title>[BREACH · CRITICAL] UIC College of Medicine, Hoag Hospital Among Latest Healthcare Data Breach Victims</title>
@@ -300,19 +273,6 @@
       <pubDate>Wed, 09 Dec 2026 16:03:27 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · CRITICAL] Kansas attorney general settles data breach lawsuit with Baker University for $50,000</title>
-      <link>https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/</link>
-      <description>Tim Carpenter reports: Attorney General Kris Kobach said Wednesday a lawsuit against Baker University for unreasonably delaying notice of a 2024 ransomware attack affecting more than 34,000 people has been settled for a minimum penalty of $50,000. Kobach said the sanction could grow to $75,000 if a court found the Baldwin City college failed to...
-
-// Category: breach // Severity: critical // Sector: education // Actor: Unattributed // Vector: Ransomware // Records (est.): 50,000,000 // $ (est.): $50,000,000 // Source: databreaches.net // Original: https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/</description>
-      <guid isPermaLink="false">obsidian-lake:item:e27f51f671b8432b</guid>
-      <category>breach</category>
-      <category>critical</category>
-      <category>education</category>
-      <category>databreaches.net</category>
-      <pubDate>Wed, 09 Dec 2026 20:32:40 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · MEDIUM] At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says</title>
       <link>https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/</link>
       <description>Dustin Volz reports: A recent hack of the F.B.I. compromised personal data belonging to at least 100,000 people and extends far beyond current and former employees of the law-enforcement agency to include security clearance information about federal judges, congressional staff and White House officials, according to a senior Democratic lawmaker. Such a figure, disclosed in...
@@ -324,19 +284,6 @@
       <category>other</category>
       <category>databreaches.net</category>
       <pubDate>Thu, 10 Dec 2026 13:55:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · MEDIUM] ShinyHunters FBI breach exposed sensitive data of at least 100,000 people</title>
-      <link>https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/</link>
-      <description>The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]
-
-// Category: breach // Severity: medium // Sector: other // Actor: ShinyHunters // Vector: Under investigation // Records (est.): 100,000 // $ (est.): $0 // Source: bleepingcomputer // Original: https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/</description>
-      <guid isPermaLink="false">obsidian-lake:item:a5106e5cf59764cc</guid>
-      <category>breach</category>
-      <category>medium</category>
-      <category>other</category>
-      <category>bleepingcomputer</category>
-      <pubDate>Thu, 10 Dec 2026 19:39:59 +0000</pubDate>
     </item>
     <item>
       <title>[BREACH · INFO] Hackers reportedly breach US Cyber Command, target Pentagon</title>
@@ -364,6 +311,47 @@
       <category>other</category>
       <category>securityweek</category>
       <pubDate>Fri, 11 Dec 2026 08:15:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] SinCity Hosting experienced a data breach. Did its customers ever read the fine print?  (1)</title>
+      <link>https://databreaches.net/2026/12/11/sincity-hosting-experienced-a-data-breach-did-its-customers-ever-read-the-fine-print/</link>
+      <description>A small hosting provider was hacked. Will they be notifying regulators in Austria, Romania, and the U.S.? Did their customers ever read their data privacy and security policy before signing up?  Sincity Hosting LLC is a small hosting provider operated by Cornel-Ilarie Munteanu. The firm is a US-registered LLC with European network infrastructure aimed primarily...
+
+// Category: breach // Severity: info // Sector: tech // Actor: Unattributed // Vector: Under investigation // Records (est.): 1 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/11/sincity-hosting-experienced-a-data-breach-did-its-customers-ever-read-the-fine-print/</description>
+      <guid isPermaLink="false">obsidian-lake:item:7eb148c6668d01ae</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>tech</category>
+      <category>databreaches.net</category>
+      <pubDate>Fri, 11 Dec 2026 12:10:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · HIGH] UI Community HomeCare Pays $4 Million to Settle Data Breach Lawsuit</title>
+      <link>https://www.hipaajournal.com/ui-community-homecare-data-breach-settlement/</link>
+      <description>&lt;p&gt;UI Community HomeCare has agreed to settle a class action lawsuit that was filed in response to a July 2025 [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/ui-community-homecare-data-breach-settlement/"&gt;UI Community HomeCare Pays $4 Million to Settle Data Breach Lawsuit&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: high // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 4,000,000 // $ (est.): $4,000,000 // Source: hipaajournal // Original: https://www.hipaajournal.com/ui-community-homecare-data-breach-settlement/</description>
+      <guid isPermaLink="false">obsidian-lake:item:8f7e1ca4d89468b7</guid>
+      <category>breach</category>
+      <category>high</category>
+      <category>healthcare</category>
+      <category>hipaajournal</category>
+      <pubDate>Fri, 11 Dec 2026 17:02:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Accumedic Data Breach Affects Multiple New York Mental Health Providers</title>
+      <link>https://www.hipaajournal.com/accumedic-computer-systems-data-breach/</link>
+      <description>&lt;p&gt;Accumedic Computer Systems, Inc., a provider of electronic medical record software and practice management systems, has reported a cybersecurity incident [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/accumedic-computer-systems-data-breach/"&gt;Accumedic Data Breach Affects Multiple New York Mental Health Providers&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/accumedic-computer-systems-data-breach/</description>
+      <guid isPermaLink="false">obsidian-lake:item:f84cedbe0289d5bd</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>healthcare</category>
+      <category>hipaajournal</category>
+      <pubDate>Fri, 11 Dec 2026 17:40:37 +0000</pubDate>
     </item>
   </channel>
 </rss>

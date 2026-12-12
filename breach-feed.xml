@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 05:17:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:57:33 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -273,19 +273,6 @@
       <pubDate>Wed, 09 Dec 2026 16:03:27 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · MEDIUM] At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says</title>
-      <link>https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/</link>
-      <description>Dustin Volz reports: A recent hack of the F.B.I. compromised personal data belonging to at least 100,000 people and extends far beyond current and former employees of the law-enforcement agency to include security clearance information about federal judges, congressional staff and White House officials, according to a senior Democratic lawmaker. Such a figure, disclosed in...
-
-// Category: breach // Severity: medium // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 100,000 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/</description>
-      <guid isPermaLink="false">obsidian-lake:item:5a37305907cbc11f</guid>
-      <category>breach</category>
-      <category>medium</category>
-      <category>other</category>
-      <category>databreaches.net</category>
-      <pubDate>Thu, 10 Dec 2026 13:55:04 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] Hackers reportedly breach US Cyber Command, target Pentagon</title>
       <link>https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/</link>
       <description>Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]
@@ -297,20 +284,6 @@
       <category>gov</category>
       <category>bleepingcomputer</category>
       <pubDate>Fri, 11 Dec 2026 07:04:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · MEDIUM] Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says</title>
-      <link>https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/</link>
-      <description>&lt;p&gt;The information of White House personnel, federal judges and congressional staff was compromised.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/"&gt;Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says&lt;/a&gt; appeared first on &lt;a href="https://www.securityweek.com"&gt;SecurityWeek&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: medium // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 100,000 // $ (est.): $0 // Source: securityweek // Original: https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/</description>
-      <guid isPermaLink="false">obsidian-lake:item:54be1bb482b02e51</guid>
-      <category>breach</category>
-      <category>medium</category>
-      <category>other</category>
-      <category>securityweek</category>
-      <pubDate>Fri, 11 Dec 2026 08:15:39 +0000</pubDate>
     </item>
     <item>
       <title>[BREACH · INFO] SinCity Hosting experienced a data breach. Did its customers ever read the fine print?  (1)</title>
@@ -352,6 +325,19 @@
       <category>healthcare</category>
       <category>hipaajournal</category>
       <pubDate>Fri, 11 Dec 2026 17:40:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Court of Appeals for the Ninth Circuit Lowers the Article III Hurdle for Certain Data-Breach Plaintiffs, but Defenses Remain</title>
+      <link>https://databreaches.net/2026/12/12/court-of-appeals-for-the-ninth-circuit-lowers-the-article-iii-hurdle-for-certain-data-breach-plaintiffs-but-defenses-remain/</link>
+      <description>Jack Altura, Tyler Bridegan, CIPP , CIPM, and Scott Hyman of Womble Bond Dickinson write: This is the fourth article in a series discussing how repeated compromises of personal information and dark-web evidence affect standing, traceability, damages, and class certification in data-breach litigation. The prior three articles are available here: Using the Dark Web to...
+
+// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/12/court-of-appeals-for-the-ninth-circuit-lowers-the-article-iii-hurdle-for-certain-data-breach-plaintiffs-but-defenses-remain/</description>
+      <guid isPermaLink="false">obsidian-lake:item:fd94013bb0ba09f1</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>other</category>
+      <category>databreaches.net</category>
+      <pubDate>Sat, 12 Dec 2026 15:49:06 +0000</pubDate>
     </item>
   </channel>
 </rss>

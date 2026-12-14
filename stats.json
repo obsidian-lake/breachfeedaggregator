@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-13T09:01:15.507820+00:00",
-  "records_exposed": 3478033000,
+  "generated_at": "2026-12-14T01:14:24.650835+00:00",
+  "records_exposed": 3325032923,
   "pii_records": 4032920,
   "dollars_lost": 4000000,
-  "items_total": 25,
-  "items_breach": 25,
+  "items_total": 18,
+  "items_breach": 18,
   "items_surveillance": 0,
   "sources_count": 9
 }

@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 09:01:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:14:24 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -153,84 +153,6 @@
       <pubDate>Wed, 18 Feb 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] CISA Admin Leaked AWS GovCloud Keys on Github</title>
-      <link>https://krebsonsecurity.com/2026/05/cisa-admin-leaked-aws-govcloud-keys-on-github/</link>
-      <description>Until this past weekend, a contractor for the Cybersecurity &amp;#038; Infrastructure Security Agency (CISA) maintained a public GitHub repository that exposed credentials to several highly privileged AWS GovCloud accounts and a large number of internal CISA systems. Security experts said the public archive included files detailing how CISA builds, tests and deploys software internally, and that it represents one of the most egregious government data leaks in recent history.
-
-// Category: breach // Severity: info // Sector: gov // Actor: Unattributed // Vector: 3rd-party / supply chain // Records (est.): 38 // $ (est.): $0 // Source: krebsonsecurity // Original: https://krebsonsecurity.com/2026/05/cisa-admin-leaked-aws-govcloud-keys-on-github/</description>
-      <guid isPermaLink="false">obsidian-lake:item:5ec3d8398ea01bae</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>gov</category>
-      <category>krebsonsecurity</category>
-      <pubDate>Mon, 18 May 2026 20:48:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] Lawmakers Demand Answers as CISA Tries to Contain Data Leak</title>
-      <link>https://krebsonsecurity.com/2026/05/lawmakers-demand-answers-as-cisa-tries-to-contain-data-leak/</link>
-      <description>Lawmakers in both houses of Congress are demanding answers from the U.S. Cybersecurity &amp;#038; Infrastructure Security Agency (CISA) after KrebsOnSecurity reported this week that a CISA contractor intentionally published AWS GovCloud keys and a vast trove of other agency secrets on a public GitHub account. The inquiry comes as CISA is still struggling to contain the breach and invalidate the leaked credentials.
-
-// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: 3rd-party / supply chain // Records (est.): 38 // $ (est.): $0 // Source: krebsonsecurity // Original: https://krebsonsecurity.com/2026/05/lawmakers-demand-answers-as-cisa-tries-to-contain-data-leak/</description>
-      <guid isPermaLink="false">obsidian-lake:item:3f8726550edb61ae</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>other</category>
-      <category>krebsonsecurity</category>
-      <pubDate>Fri, 22 May 2026 16:34:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] Lessons Learned from CISA’s Recent GitHub Leak</title>
-      <link>https://krebsonsecurity.com/2026/07/lessons-learned-from-cisas-recent-github-leak/</link>
-      <description>The Cybersecurity and Infrastructure Security Agency (CISA) has issued a postmortem on a data leak in which a contractor published dozens of internal CISA credentials -- including AWS Govcloud keys -- in a public GitHub repository for almost six months before being notified by KrebsOnSecurity. Experts say the gaps identified in the agency's initial response provide important lessons that all security teams should absorb.
-
-// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: 3rd-party / supply chain // Records (est.): 0 // $ (est.): $0 // Source: krebsonsecurity // Original: https://krebsonsecurity.com/2026/07/lessons-learned-from-cisas-recent-github-leak/</description>
-      <guid isPermaLink="false">obsidian-lake:item:7112bb85f69498e7</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>other</category>
-      <category>krebsonsecurity</category>
-      <pubDate>Mon, 13 Jul 2026 15:03:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] ShinyHunters Extorted Boeing Spin-off Prior to Arrests</title>
-      <link>https://krebsonsecurity.com/2026/10/shinyhunters-extorted-boeing-spin-off-prior-to-arrests/</link>
-      <description>A teenager from Amman, Jordan suspected of leading the prolific data theft and extortion group ShinyHunters has been detained and is reportedly cooperating with the FBI to identify other members of the hacking gang. KrebsOnSecurity has learned that the suspect, who uses the hacker handle "Rey," was detained as ShinyHunters was in the process of extorting a business unit recently divested by the global aerospace company Boeing, which manufactures the fleet of planes used by the employer of Rey's father -- Royal Jordanian Airlines.
-
-// Category: breach // Severity: info // Sector: other // Actor: ShinyHunters // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: krebsonsecurity // Original: https://krebsonsecurity.com/2026/10/shinyhunters-extorted-boeing-spin-off-prior-to-arrests/</description>
-      <guid isPermaLink="false">obsidian-lake:item:1c8923e8bcf88b7d</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>other</category>
-      <category>krebsonsecurity</category>
-      <pubDate>Wed, 07 Oct 2026 13:48:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site</title>
-      <link>https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/</link>
-      <description>U.S. federal investigators pursuing the ShinyHunters hacking group that recently stole highly sensitive data from the FBI have identified executives at two different ransomware negotiation firms who maintained unusually close relations with the extortion group, KrebsOnSecurity has learned. Sources close to the investigation say one of the executives in the United States even helped ShinyHunters operate a website that pressured victims into paying a ransom.
-
-// Category: breach // Severity: info // Sector: other // Actor: ShinyHunters // Vector: Ransomware // Records (est.): 0 // $ (est.): $0 // Source: krebsonsecurity // Original: https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/</description>
-      <guid isPermaLink="false">obsidian-lake:item:deacdc2e65dd2195</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>other</category>
-      <category>krebsonsecurity</category>
-      <pubDate>Mon, 19 Oct 2026 13:48:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · CRITICAL] Lawmakers Probe Data Security at ID Verification Firms</title>
-      <link>https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/</link>
-      <description>Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.
-
-// Category: breach // Severity: critical // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 153,000,000 // $ (est.): $0 // Source: krebsonsecurity // Original: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/</description>
-      <guid isPermaLink="false">obsidian-lake:item:ff8cc1b2d0ddadfe</guid>
-      <category>breach</category>
-      <category>critical</category>
-      <category>other</category>
-      <category>krebsonsecurity</category>
-      <pubDate>Wed, 02 Dec 2026 15:17:48 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] Study Reveals Patient Data Is Being Exposed to Unauthorized AI Agents</title>
       <link>https://www.hipaajournal.com/ai-agents-healthcare-security/</link>
       <description>&lt;p&gt;A recent cross-sector study shows that artificial intelligence (AI) agents are being deployed faster than they can be secured and [&amp;#8230;]&lt;/p&gt;
@@ -284,19 +206,6 @@
       <category>gov</category>
       <category>bleepingcomputer</category>
       <pubDate>Fri, 11 Dec 2026 07:04:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] SinCity Hosting experienced a data breach. Did its customers ever read the fine print?  (1)</title>
-      <link>https://databreaches.net/2026/12/11/sincity-hosting-experienced-a-data-breach-did-its-customers-ever-read-the-fine-print/</link>
-      <description>A small hosting provider was hacked. Will they be notifying regulators in Austria, Romania, and the U.S.? Did their customers ever read their data privacy and security policy before signing up?  Sincity Hosting LLC is a small hosting provider operated by Cornel-Ilarie Munteanu. The firm is a US-registered LLC with European network infrastructure aimed primarily...
-
-// Category: breach // Severity: info // Sector: tech // Actor: Unattributed // Vector: Under investigation // Records (est.): 1 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/11/sincity-hosting-experienced-a-data-breach-did-its-customers-ever-read-the-fine-print/</description>
-      <guid isPermaLink="false">obsidian-lake:item:7eb148c6668d01ae</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>tech</category>
-      <category>databreaches.net</category>
-      <pubDate>Fri, 11 Dec 2026 12:10:12 +0000</pubDate>
     </item>
     <item>
       <title>[BREACH · HIGH] UI Community HomeCare Pays $4 Million to Settle Data Breach Lawsuit</title>

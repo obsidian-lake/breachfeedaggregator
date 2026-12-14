@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 01:14:24 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:07:39 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -153,6 +153,84 @@
       <pubDate>Wed, 18 Feb 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>[BREACH · INFO] CISA Admin Leaked AWS GovCloud Keys on Github</title>
+      <link>https://krebsonsecurity.com/2026/05/cisa-admin-leaked-aws-govcloud-keys-on-github/</link>
+      <description>Until this past weekend, a contractor for the Cybersecurity &amp;#038; Infrastructure Security Agency (CISA) maintained a public GitHub repository that exposed credentials to several highly privileged AWS GovCloud accounts and a large number of internal CISA systems. Security experts said the public archive included files detailing how CISA builds, tests and deploys software internally, and that it represents one of the most egregious government data leaks in recent history.
+
+// Category: breach // Severity: info // Sector: gov // Actor: Unattributed // Vector: 3rd-party / supply chain // Records (est.): 38 // $ (est.): $0 // Source: krebsonsecurity // Original: https://krebsonsecurity.com/2026/05/cisa-admin-leaked-aws-govcloud-keys-on-github/</description>
+      <guid isPermaLink="false">obsidian-lake:item:5ec3d8398ea01bae</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>gov</category>
+      <category>krebsonsecurity</category>
+      <pubDate>Mon, 18 May 2026 20:48:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Lawmakers Demand Answers as CISA Tries to Contain Data Leak</title>
+      <link>https://krebsonsecurity.com/2026/05/lawmakers-demand-answers-as-cisa-tries-to-contain-data-leak/</link>
+      <description>Lawmakers in both houses of Congress are demanding answers from the U.S. Cybersecurity &amp;#038; Infrastructure Security Agency (CISA) after KrebsOnSecurity reported this week that a CISA contractor intentionally published AWS GovCloud keys and a vast trove of other agency secrets on a public GitHub account. The inquiry comes as CISA is still struggling to contain the breach and invalidate the leaked credentials.
+
+// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: 3rd-party / supply chain // Records (est.): 38 // $ (est.): $0 // Source: krebsonsecurity // Original: https://krebsonsecurity.com/2026/05/lawmakers-demand-answers-as-cisa-tries-to-contain-data-leak/</description>
+      <guid isPermaLink="false">obsidian-lake:item:3f8726550edb61ae</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>other</category>
+      <category>krebsonsecurity</category>
+      <pubDate>Fri, 22 May 2026 16:34:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Lessons Learned from CISA’s Recent GitHub Leak</title>
+      <link>https://krebsonsecurity.com/2026/07/lessons-learned-from-cisas-recent-github-leak/</link>
+      <description>The Cybersecurity and Infrastructure Security Agency (CISA) has issued a postmortem on a data leak in which a contractor published dozens of internal CISA credentials -- including AWS Govcloud keys -- in a public GitHub repository for almost six months before being notified by KrebsOnSecurity. Experts say the gaps identified in the agency's initial response provide important lessons that all security teams should absorb.
+
+// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: 3rd-party / supply chain // Records (est.): 0 // $ (est.): $0 // Source: krebsonsecurity // Original: https://krebsonsecurity.com/2026/07/lessons-learned-from-cisas-recent-github-leak/</description>
+      <guid isPermaLink="false">obsidian-lake:item:7112bb85f69498e7</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>other</category>
+      <category>krebsonsecurity</category>
+      <pubDate>Mon, 13 Jul 2026 15:03:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] ShinyHunters Extorted Boeing Spin-off Prior to Arrests</title>
+      <link>https://krebsonsecurity.com/2026/10/shinyhunters-extorted-boeing-spin-off-prior-to-arrests/</link>
+      <description>A teenager from Amman, Jordan suspected of leading the prolific data theft and extortion group ShinyHunters has been detained and is reportedly cooperating with the FBI to identify other members of the hacking gang. KrebsOnSecurity has learned that the suspect, who uses the hacker handle "Rey," was detained as ShinyHunters was in the process of extorting a business unit recently divested by the global aerospace company Boeing, which manufactures the fleet of planes used by the employer of Rey's father -- Royal Jordanian Airlines.
+
+// Category: breach // Severity: info // Sector: other // Actor: ShinyHunters // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: krebsonsecurity // Original: https://krebsonsecurity.com/2026/10/shinyhunters-extorted-boeing-spin-off-prior-to-arrests/</description>
+      <guid isPermaLink="false">obsidian-lake:item:1c8923e8bcf88b7d</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>other</category>
+      <category>krebsonsecurity</category>
+      <pubDate>Wed, 07 Oct 2026 13:48:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site</title>
+      <link>https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/</link>
+      <description>U.S. federal investigators pursuing the ShinyHunters hacking group that recently stole highly sensitive data from the FBI have identified executives at two different ransomware negotiation firms who maintained unusually close relations with the extortion group, KrebsOnSecurity has learned. Sources close to the investigation say one of the executives in the United States even helped ShinyHunters operate a website that pressured victims into paying a ransom.
+
+// Category: breach // Severity: info // Sector: other // Actor: ShinyHunters // Vector: Ransomware // Records (est.): 0 // $ (est.): $0 // Source: krebsonsecurity // Original: https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/</description>
+      <guid isPermaLink="false">obsidian-lake:item:deacdc2e65dd2195</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>other</category>
+      <category>krebsonsecurity</category>
+      <pubDate>Mon, 19 Oct 2026 13:48:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · CRITICAL] Lawmakers Probe Data Security at ID Verification Firms</title>
+      <link>https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/</link>
+      <description>Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.
+
+// Category: breach // Severity: critical // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 153,000,000 // $ (est.): $0 // Source: krebsonsecurity // Original: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/</description>
+      <guid isPermaLink="false">obsidian-lake:item:ff8cc1b2d0ddadfe</guid>
+      <category>breach</category>
+      <category>critical</category>
+      <category>other</category>
+      <category>krebsonsecurity</category>
+      <pubDate>Wed, 02 Dec 2026 15:17:48 +0000</pubDate>
+    </item>
+    <item>
       <title>[BREACH · INFO] Study Reveals Patient Data Is Being Exposed to Unauthorized AI Agents</title>
       <link>https://www.hipaajournal.com/ai-agents-healthcare-security/</link>
       <description>&lt;p&gt;A recent cross-sector study shows that artificial intelligence (AI) agents are being deployed faster than they can be secured and [&amp;#8230;]&lt;/p&gt;
@@ -195,19 +273,6 @@
       <pubDate>Wed, 09 Dec 2026 16:03:27 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] Hackers reportedly breach US Cyber Command, target Pentagon</title>
-      <link>https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/</link>
-      <description>Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]
-
-// Category: breach // Severity: info // Sector: gov // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: bleepingcomputer // Original: https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/</description>
-      <guid isPermaLink="false">obsidian-lake:item:f905860283a33988</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>gov</category>
-      <category>bleepingcomputer</category>
-      <pubDate>Fri, 11 Dec 2026 07:04:46 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · HIGH] UI Community HomeCare Pays $4 Million to Settle Data Breach Lawsuit</title>
       <link>https://www.hipaajournal.com/ui-community-homecare-data-breach-settlement/</link>
       <description>&lt;p&gt;UI Community HomeCare has agreed to settle a class action lawsuit that was filed in response to a July 2025 [&amp;#8230;]&lt;/p&gt;
@@ -247,6 +312,73 @@
       <category>other</category>
       <category>databreaches.net</category>
       <pubDate>Sat, 12 Dec 2026 15:49:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit</title>
+      <link>https://therecord.media/uk-blames-fsb-for-energy-cyberattack</link>
+      <description>Britain on Monday accused the signals intelligence arm of Russia’s Federal Security Service (FSB) of carrying out a cyberattack on its energy sector in June and imposed sanctions on the unit it blamed for the operation.
+
+// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/uk-blames-fsb-for-energy-cyberattack</description>
+      <guid isPermaLink="false">obsidian-lake:item:a02c7138c441d42c</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>other</category>
+      <category>therecord</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks</title>
+      <link>https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/</link>
+      <description>&lt;p&gt;A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/"&gt;US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks&lt;/a&gt; appeared first on &lt;a href="https://www.securityweek.com"&gt;SecurityWeek&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: info // Sector: gov // Actor: Unattributed // Vector: Ransomware // Records (est.): 0 // $ (est.): $0 // Source: securityweek // Original: https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/</description>
+      <guid isPermaLink="false">obsidian-lake:item:611f7b7e5c7c48f2</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>gov</category>
+      <category>securityweek</category>
+      <pubDate>Mon, 14 Dec 2026 11:03:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Deloitte Notifies US Employees of Payroll Data Breach</title>
+      <link>https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/</link>
+      <description>&lt;p&gt;In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/"&gt;Deloitte Notifies US Employees of Payroll Data Breach&lt;/a&gt; appeared first on &lt;a href="https://www.securityweek.com"&gt;SecurityWeek&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: info // Sector: finance // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: securityweek // Original: https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/</description>
+      <guid isPermaLink="false">obsidian-lake:item:e61334b12a5826bd</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>finance</category>
+      <category>securityweek</category>
+      <pubDate>Mon, 14 Dec 2026 12:06:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · CRITICAL] Avant breach exposes identity data on nearly 11 million people</title>
+      <link>https://databreaches.net/2026/12/14/avant-breach-exposes-identity-data-on-nearly-11-million-people/</link>
+      <description>Anthony Kimery reports on another breach claimed by n0n: A data breach at U.S. financial technology company Avant has exposed the personal information of nearly 11 million people, including Social Security numbers, government-issued identification numbers and banking information after an unauthorized third party gained access to company-held data using a vendor’s credentials. Avant says unauthorized...
+
+// Category: breach // Severity: critical // Sector: finance // Actor: Unattributed // Vector: 3rd-party / supply chain // Records (est.): 11,000,000 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/14/avant-breach-exposes-identity-data-on-nearly-11-million-people/</description>
+      <guid isPermaLink="false">obsidian-lake:item:4680b9522d1c5510</guid>
+      <category>breach</category>
+      <category>critical</category>
+      <category>finance</category>
+      <category>databreaches.net</category>
+      <pubDate>Mon, 14 Dec 2026 14:37:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] U.S. Space, Energy And Patent Agencies Hit By New AI Hacking Wave, Data Shows</title>
+      <link>https://databreaches.net/2026/12/14/u-s-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/</link>
+      <description>Raphael Satter reports: A fresh wave of AI-powered hacks has hit the U.S. space agency NASA, the Department of Energy and the Patent Office, along with nearly 80 other federal, state and local government agencies, following the disclosure of a weakness in Microsoft software, according to data reviewed by Reuters. Reuters could not immediately ascertain...
+
+// Category: breach // Severity: info // Sector: gov // Actor: Unattributed // Vector: Under investigation // Records (est.): 80 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/14/u-s-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/</description>
+      <guid isPermaLink="false">obsidian-lake:item:bffdc56f324a20d1</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>gov</category>
+      <category>databreaches.net</category>
+      <pubDate>Mon, 14 Dec 2026 15:08:05 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 17:28:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:30:47 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -393,6 +393,32 @@
       <category>healthcare</category>
       <category>hipaajournal</category>
       <pubDate>Wed, 16 Dec 2026 15:35:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug</title>
+      <link>https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS</link>
+      <description>Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.
+
+// Category: breach // Severity: info // Sector: other // Actor: Researchers (whitehat) // Vector: Ransomware // Records (est.): 0 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS</description>
+      <guid isPermaLink="false">obsidian-lake:item:ab60c85c03ff18a4</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>other</category>
+      <category>therecord</category>
+      <pubDate>Wed, 16 Dec 2026 20:52:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Exclusive: Two small school districts hacked and leaked; access allegedly linked to credentials found on infostealer logs</title>
+      <link>https://databreaches.net/2026/12/16/exclusive-two-small-school-districts-hacked-and-leaked-access-allegedly-linked-to-credentials-found-on-infostealer-logs/</link>
+      <description>On December 11, a new forum user on a clearnet hacking forum leaked data purportedly from Wellsville USD 289 in Kansas. The user claimed: this breach was done by me on 2026/12/2 and contains the full SIS databases for wellsville middle school, elementary school and high school -all student personal info (names, contact info, addresses,...
+
+// Category: breach // Severity: info // Sector: education // Actor: Unattributed // Vector: Credential abuse // Records (est.): 2,026 // $ (est.): $289 // Source: databreaches.net // Original: https://databreaches.net/2026/12/16/exclusive-two-small-school-districts-hacked-and-leaked-access-allegedly-linked-to-credentials-found-on-infostealer-logs/</description>
+      <guid isPermaLink="false">obsidian-lake:item:dab60bc63ad9a32b</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>education</category>
+      <category>databreaches.net</category>
+      <pubDate>Wed, 16 Dec 2026 22:54:34 +0000</pubDate>
     </item>
   </channel>
 </rss>

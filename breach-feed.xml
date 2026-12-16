@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:21:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:28:33 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -231,34 +231,6 @@
       <pubDate>Wed, 02 Dec 2026 15:17:48 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · HIGH] UI Community HomeCare Pays $4 Million to Settle Data Breach Lawsuit</title>
-      <link>https://www.hipaajournal.com/ui-community-homecare-data-breach-settlement/</link>
-      <description>&lt;p&gt;UI Community HomeCare has agreed to settle a class action lawsuit that was filed in response to a July 2025 [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/ui-community-homecare-data-breach-settlement/"&gt;UI Community HomeCare Pays $4 Million to Settle Data Breach Lawsuit&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: high // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 4,000,000 // $ (est.): $4,000,000 // Source: hipaajournal // Original: https://www.hipaajournal.com/ui-community-homecare-data-breach-settlement/</description>
-      <guid isPermaLink="false">obsidian-lake:item:8f7e1ca4d89468b7</guid>
-      <category>breach</category>
-      <category>high</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Fri, 11 Dec 2026 17:02:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] Accumedic Data Breach Affects Multiple New York Mental Health Providers</title>
-      <link>https://www.hipaajournal.com/accumedic-computer-systems-data-breach/</link>
-      <description>&lt;p&gt;Accumedic Computer Systems, Inc., a provider of electronic medical record software and practice management systems, has reported a cybersecurity incident [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/accumedic-computer-systems-data-breach/"&gt;Accumedic Data Breach Affects Multiple New York Mental Health Providers&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/accumedic-computer-systems-data-breach/</description>
-      <guid isPermaLink="false">obsidian-lake:item:f84cedbe0289d5bd</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Fri, 11 Dec 2026 17:40:37 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · CRITICAL] RevSpring Data Breach Affects 2.2 Million Patients</title>
       <link>https://www.hipaajournal.com/revspring-data-breach/</link>
       <description>&lt;p&gt;A Tennessee-based software and communications company has announced a major data security incident involving unauthorized access to systems containing the [&amp;#8230;]&lt;/p&gt;
@@ -287,19 +259,6 @@
       <pubDate>Mon, 14 Dec 2026 16:35:14 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure</title>
-      <link>https://therecord.media/ransomware-kazu-morocco-arrest</link>
-      <description>An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend.
-
-// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Ransomware // Records (est.): 0 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/ransomware-kazu-morocco-arrest</description>
-      <guid isPermaLink="false">obsidian-lake:item:ff6e448e6386d31e</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>other</category>
-      <category>therecord</category>
-      <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] HIPAA Violation Cases: Types &amp; Consequences</title>
       <link>https://www.hipaajournal.com/hipaa-violation-cases/</link>
       <description>&lt;p&gt;HIPAA violation cases are compliance investigations that result from a data breach being reported to the Department of Health and [&amp;#8230;]&lt;/p&gt;
@@ -314,32 +273,6 @@
       <pubDate>Mon, 14 Dec 2026 23:17:33 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] FTC Rescinds Policy Statement On Breaches Suffered By Health Apps</title>
-      <link>https://databreaches.net/2026/12/14/ftc-rescinds-policy-statement-on-breaches-suffered-by-health-apps/</link>
-      <description>Carolyn V. Metnick, Megan Miller, and Michael D. Sutton or Sheppard, Mullin, Richter &amp;#38; Hampton LLP write: The Federal Trade Commission (“FTC”) recently reiterated that the Health Breach Notification Rule (the “Rule”) governs health information derived from apps and tools such as fitness trackers, virtual health assistants, and mental health and wellness apps.[1] This move...
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 38 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/14/ftc-rescinds-policy-statement-on-breaches-suffered-by-health-apps/</description>
-      <guid isPermaLink="false">obsidian-lake:item:8ddac63309148f8b</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>databreaches.net</category>
-      <pubDate>Tue, 15 Dec 2026 01:14:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] Barnes &amp; Noble discloses data breach exposing customer info</title>
-      <link>https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/</link>
-      <description>US retail bookstore chain giant Barnes &amp; Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]
-
-// Category: breach // Severity: info // Sector: retail // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: bleepingcomputer // Original: https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/</description>
-      <guid isPermaLink="false">obsidian-lake:item:4941ee6ec4763a8e</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>retail</category>
-      <category>bleepingcomputer</category>
-      <pubDate>Tue, 15 Dec 2026 07:29:12 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] Healthcare Data Breach Statistics – Updated for 2026</title>
       <link>https://www.hipaajournal.com/healthcare-data-breach-statistics/</link>
       <description>&lt;p&gt;The HIPAA Journal has compiled healthcare data breach statistics from October 2009, when the Department of Health and Human Services [&amp;#8230;]&lt;/p&gt;
@@ -352,71 +285,6 @@
       <category>healthcare</category>
       <category>hipaajournal</category>
       <pubDate>Tue, 15 Dec 2026 07:30:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] Nine state Affordable Care Act marketplaces went down amid possible cyberattack</title>
-      <link>https://databreaches.net/2026/12/15/nine-state-affordable-care-act-marketplaces-went-down-amid-possible-cyberattack/</link>
-      <description>Elizabeth Casolo reports: Nine state ACA marketplaces went dark starting the evening of Dec. 10 amid a possible cyberattack on technology vendor Vimo, according to a Dec. 11 report from The Wall Street Journal. State-run exchanges were unavailable in Pennsylvania, Georgia, Nevada, Virginia, Oregon, Illinois, Minnesota, New Jersey and New Mexico. The outage came in...
-
-// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: 3rd-party / supply chain // Records (est.): 11 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/15/nine-state-affordable-care-act-marketplaces-went-down-amid-possible-cyberattack/</description>
-      <guid isPermaLink="false">obsidian-lake:item:85226ca898270e19</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>other</category>
-      <category>databreaches.net</category>
-      <pubDate>Tue, 15 Dec 2026 13:49:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · CRITICAL] Cyberattack on Spanish payment platform may have exposed data from 500,000 bank cards</title>
-      <link>https://databreaches.net/2026/12/15/cyberattack-on-spanish-payment-platform-may-have-exposed-data-from-500000-bank-cards/</link>
-      <description>Alyssa McMurtry reports: A cyberattack on Spanish payment platform Redsys during Cyber Monday may have exposed the financial details of around 500,000 bank cards, Spanish media reported late Monday. The company, owned by Spanish financial institutions, confirmed on the US social media platform X that it had detected and neutralized an incident affecting a small...
-
-// Category: breach // Severity: critical // Sector: finance // Actor: Unattributed // Vector: Under investigation // Records (est.): 500,000,000,000,000 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/15/cyberattack-on-spanish-payment-platform-may-have-exposed-data-from-500000-bank-cards/</description>
-      <guid isPermaLink="false">obsidian-lake:item:20ba20a0f2508e01</guid>
-      <category>breach</category>
-      <category>critical</category>
-      <category>finance</category>
-      <category>databreaches.net</category>
-      <pubDate>Tue, 15 Dec 2026 13:49:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] Insurance giants MetLife and Mutual of Omaha reveal breaches</title>
-      <link>https://databreaches.net/2026/12/15/insurance-giants-metlife-and-mutual-of-omaha-reveal-breaches/</link>
-      <description>CNA reports: MetLife said on Tuesday a data breach last month exposed certain information within its US group benefits portals, making it the latest in a string of cyberattacks on life insurers in recent weeks. The financial services industry has witnessed a surge in cyber incidents over the past few months ​as AI tools allow...
-
-// Category: breach // Severity: info // Sector: finance // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/15/insurance-giants-metlife-and-mutual-of-omaha-reveal-breaches/</description>
-      <guid isPermaLink="false">obsidian-lake:item:162c511407a30b69</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>finance</category>
-      <category>databreaches.net</category>
-      <pubDate>Tue, 15 Dec 2026 13:49:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] Suspected cyber incident disrupts Bothwell patient portal in Missouri</title>
-      <link>https://databreaches.net/2026/12/15/suspected-cyber-incident-disrupts-bothwell-patient-portal-in-missouri/</link>
-      <description>DysruptionHub reports: Bothwell Regional Health Center took its patient portal offline in Sedalia, Missouri, while investigating a possible cyber threat, cutting off online access to test results and other medical records. The hospital said in a Dec. 12 social media post that it had taken computer systems offline and was working with investigators, KMZU reported....
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 12 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/15/suspected-cyber-incident-disrupts-bothwell-patient-portal-in-missouri/</description>
-      <guid isPermaLink="false">obsidian-lake:item:5af379c9b4a198a1</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>databreaches.net</category>
-      <pubDate>Tue, 15 Dec 2026 13:49:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions</title>
-      <link>https://therecord.media/radnet-radiology-company-reports-cyberattacks</link>
-      <description>A report to the SEC by RadNet lists three incidents in October, November and December — each of which likely exposed patient data.
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/radnet-radiology-company-reports-cyberattacks</description>
-      <guid isPermaLink="false">obsidian-lake:item:16dcfae38f7ede32</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>therecord</category>
-      <pubDate>Tue, 15 Dec 2026 16:11:00 +0000</pubDate>
     </item>
     <item>
       <title>[BREACH · INFO] Praxis EMR Listed by Three Threat Groups; Three More Ransomware Attacks Confirmed</title>
@@ -446,19 +314,6 @@
       <pubDate>Tue, 15 Dec 2026 17:56:53 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] MetLife confirms cyberattack that exposed data on employee benefits portals</title>
-      <link>https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals</link>
-      <description>The New York City-based insurance giant told the Securities and Exchange Commission Tuesday that it took certain systems offline for several hours after discovering the incident, but those systems are now “operational and stable.”
-
-// Category: breach // Severity: info // Sector: finance // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals</description>
-      <guid isPermaLink="false">obsidian-lake:item:5707298eb35a862e</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>finance</category>
-      <category>therecord</category>
-      <pubDate>Tue, 15 Dec 2026 18:26:00 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] International Law Enforcement Operation Disrupts Akira Ransomware Group</title>
       <link>https://www.hipaajournal.com/akira-ransomware-group-disruption/</link>
       <description>&lt;p&gt;An international law enforcement operation dubbed “Operation Dystopia” has disrupted the infrastructure of the Akira ransomware group. Akira is a [&amp;#8230;]&lt;/p&gt;
@@ -471,6 +326,73 @@
       <category>healthcare</category>
       <category>hipaajournal</category>
       <pubDate>Tue, 15 Dec 2026 19:11:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Insurance giant MetLife discloses breach of groups benefits portals</title>
+      <link>https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/</link>
+      <description>MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]
+
+// Category: breach // Severity: info // Sector: finance // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: bleepingcomputer // Original: https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/</description>
+      <guid isPermaLink="false">obsidian-lake:item:1a7483ef2441f018</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>finance</category>
+      <category>bleepingcomputer</category>
+      <pubDate>Wed, 16 Dec 2026 07:19:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] CISA: Ransomware gangs now exploiting VMware auth bypass flaw</title>
+      <link>https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/</link>
+      <description>Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]
+
+// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Ransomware // Records (est.): 0 // $ (est.): $0 // Source: bleepingcomputer // Original: https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/</description>
+      <guid isPermaLink="false">obsidian-lake:item:cebddd228adceee1</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>other</category>
+      <category>bleepingcomputer</category>
+      <pubDate>Wed, 16 Dec 2026 08:29:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents</title>
+      <link>https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/</link>
+      <description>&lt;p&gt;Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"&gt;Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents&lt;/a&gt; appeared first on &lt;a href="https://www.securityweek.com"&gt;SecurityWeek&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: securityweek // Original: https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/</description>
+      <guid isPermaLink="false">obsidian-lake:item:629b9129c7451619</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>other</category>
+      <category>securityweek</category>
+      <pubDate>Wed, 16 Dec 2026 11:31:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] EU and UK issue fresh cyber sanctions</title>
+      <link>https://databreaches.net/2026/12/16/eu-and-uk-issue-fresh-cyber-sanctions/</link>
+      <description>Catalin Cimpanu reports: The EU and the UK on Monday both imposed separate sanctions on Iranian and Russian hackers, respectively, for cyberattacks that resulted in pretty serious consequences this year. The UK sanctioned FSB Center 16, a notorious cyberintelligence arm of the Russian Federal Security Service. UK officials said FSB cyber units hacked &amp;#8220;a target...
+
+// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,220 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/16/eu-and-uk-issue-fresh-cyber-sanctions/</description>
+      <guid isPermaLink="false">obsidian-lake:item:416088a0a9bc32e9</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>other</category>
+      <category>databreaches.net</category>
+      <pubDate>Wed, 16 Dec 2026 15:09:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · HIGH] CareCloud Agrees to Pay $4 Million to Settle Class Action Data Breach Litigation</title>
+      <link>https://www.hipaajournal.com/carecloud-data-breach-settlement/</link>
+      <description>&lt;p&gt;CareCloud, a cloud-based electronic health records vendor, has told the U.S. Securities and Exchange Commission that it has agreed to [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/carecloud-data-breach-settlement/"&gt;CareCloud Agrees to Pay $4 Million to Settle Class Action Data Breach Litigation&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: high // Sector: healthcare // Actor: Unattributed // Vector: 3rd-party / supply chain // Records (est.): 4,000,000 // $ (est.): $4,000,000 // Source: hipaajournal // Original: https://www.hipaajournal.com/carecloud-data-breach-settlement/</description>
+      <guid isPermaLink="false">obsidian-lake:item:547ef0e67d58ad6e</guid>
+      <category>breach</category>
+      <category>high</category>
+      <category>healthcare</category>
+      <category>hipaajournal</category>
+      <pubDate>Wed, 16 Dec 2026 15:35:37 +0000</pubDate>
     </item>
   </channel>
 </rss>

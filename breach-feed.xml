@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:30:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:54:12 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -328,6 +328,19 @@
       <pubDate>Tue, 15 Dec 2026 19:11:03 +0000</pubDate>
     </item>
     <item>
+      <title>[BREACH · HIGH] One Hop From the Palace: What the Changi Breach Reveals About the Systems That Move Us</title>
+      <link>https://www.upguard.com/labs/commentary/one-hop-from-the-palace-changi-breach</link>
+      <description>Changi Airport lost passport data for 1.7 million passengers the same day a researcher showed royals' passports exposed by visa portals. International travel is only as secure as its weakest node.
+
+// Category: breach // Severity: high // Sector: other // Actor: Researchers (whitehat) // Vector: Under investigation // Records (est.): 1,700,000 // $ (est.): $0 // Source: upguard // Original: https://www.upguard.com/labs/commentary/one-hop-from-the-palace-changi-breach</description>
+      <guid isPermaLink="false">obsidian-lake:item:36f5849937af83bd</guid>
+      <category>breach</category>
+      <category>high</category>
+      <category>other</category>
+      <category>upguard</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>[BREACH · INFO] Insurance giant MetLife discloses breach of groups benefits portals</title>
       <link>https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/</link>
       <description>MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]
@@ -419,6 +432,19 @@
       <category>education</category>
       <category>databreaches.net</category>
       <pubDate>Wed, 16 Dec 2026 22:54:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] US Justice Department confirms cyberattack amid AI hacking wave</title>
+      <link>https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/</link>
+      <description>The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]
+
+// Category: breach // Severity: info // Sector: gov // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: bleepingcomputer // Original: https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/</description>
+      <guid isPermaLink="false">obsidian-lake:item:25817a02b56c0938</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>gov</category>
+      <category>bleepingcomputer</category>
+      <pubDate>Thu, 17 Dec 2026 01:34:34 +0000</pubDate>
     </item>
   </channel>
 </rss>

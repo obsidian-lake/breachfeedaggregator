@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 11:28:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:18:19 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -231,20 +231,6 @@
       <pubDate>Wed, 02 Dec 2026 15:17:48 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · CRITICAL] RevSpring Data Breach Affects 2.2 Million Patients</title>
-      <link>https://www.hipaajournal.com/revspring-data-breach/</link>
-      <description>&lt;p&gt;A Tennessee-based software and communications company has announced a major data security incident involving unauthorized access to systems containing the [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/revspring-data-breach/"&gt;RevSpring Data Breach Affects 2.2 Million Patients&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: critical // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 2,200,000 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/revspring-data-breach/</description>
-      <guid isPermaLink="false">obsidian-lake:item:3f8841a45a726552</guid>
-      <category>breach</category>
-      <category>critical</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Mon, 14 Dec 2026 16:22:43 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · CRITICAL] Bigfork Valley Hospital Settles Class Action Data Breach Lawsuit</title>
       <link>https://www.hipaajournal.com/bifork-valley-hospital-data-breach-settlement/</link>
       <description>&lt;p&gt;Northern Itasca Hospital District, doing business as Bigfork Valley Hospital in Minnesota, has agreed to settle a class action lawsuit [&amp;#8230;]&lt;/p&gt;
@@ -301,19 +287,6 @@
       <pubDate>Tue, 15 Dec 2026 17:15:59 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] Praxis EMR Listed by Three Threat Groups</title>
-      <link>https://databreaches.net/2026/12/15/praxis-emr-listed-by-three-threat-groups/</link>
-      <description>Good catch by Steve Alder over on HIPAA Journal: Three threat actors (two ransomware groups and one data theft and extortion group) have added Praxis EMR to their data leak sites. The Insomnia ransomware group added Praxis EMR to its data leak site in early October 2026. Insomnia’s attack is estimated to have occurred on...
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Ransomware // Records (est.): 2,026 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/15/praxis-emr-listed-by-three-threat-groups/</description>
-      <guid isPermaLink="false">obsidian-lake:item:1da394cdbb87f0a2</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>databreaches.net</category>
-      <pubDate>Tue, 15 Dec 2026 17:56:53 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] International Law Enforcement Operation Disrupts Akira Ransomware Group</title>
       <link>https://www.hipaajournal.com/akira-ransomware-group-disruption/</link>
       <description>&lt;p&gt;An international law enforcement operation dubbed “Operation Dystopia” has disrupted the infrastructure of the Akira ransomware group. Akira is a [&amp;#8230;]&lt;/p&gt;
@@ -339,20 +312,6 @@
       <category>other</category>
       <category>upguard</category>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents</title>
-      <link>https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/</link>
-      <description>&lt;p&gt;Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"&gt;Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents&lt;/a&gt; appeared first on &lt;a href="https://www.securityweek.com"&gt;SecurityWeek&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: securityweek // Original: https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/</description>
-      <guid isPermaLink="false">obsidian-lake:item:629b9129c7451619</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>other</category>
-      <category>securityweek</category>
-      <pubDate>Wed, 16 Dec 2026 11:31:30 +0000</pubDate>
     </item>
     <item>
       <title>[BREACH · INFO] EU and UK issue fresh cyber sanctions</title>
@@ -382,19 +341,6 @@
       <pubDate>Wed, 16 Dec 2026 15:35:37 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug</title>
-      <link>https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS</link>
-      <description>Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.
-
-// Category: breach // Severity: info // Sector: other // Actor: Researchers (whitehat) // Vector: Ransomware // Records (est.): 0 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS</description>
-      <guid isPermaLink="false">obsidian-lake:item:ab60c85c03ff18a4</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>other</category>
-      <category>therecord</category>
-      <pubDate>Wed, 16 Dec 2026 20:52:00 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] Exclusive: Two small school districts hacked and leaked; access allegedly linked to credentials found on infostealer logs</title>
       <link>https://databreaches.net/2026/12/16/exclusive-two-small-school-districts-hacked-and-leaked-access-allegedly-linked-to-credentials-found-on-infostealer-logs/</link>
       <description>On December 11, a new forum user on a clearnet hacking forum leaked data purportedly from Wellsville USD 289 in Kansas. The user claimed: this breach was done by me on 2026/12/2 and contains the full SIS databases for wellsville middle school, elementary school and high school -all student personal info (names, contact info, addresses,...
@@ -419,6 +365,46 @@
       <category>gov</category>
       <category>bleepingcomputer</category>
       <pubDate>Thu, 17 Dec 2026 01:34:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] US Justice Department Reportedly Hacked via NemesIIS Vulnerability</title>
+      <link>https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/</link>
+      <description>&lt;p&gt;Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"&gt;US Justice Department Reportedly Hacked via NemesIIS Vulnerability&lt;/a&gt; appeared first on &lt;a href="https://www.securityweek.com"&gt;SecurityWeek&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: securityweek // Original: https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/</description>
+      <guid isPermaLink="false">obsidian-lake:item:f89e7bac59e6afbd</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>other</category>
+      <category>securityweek</category>
+      <pubDate>Thu, 17 Dec 2026 12:34:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] OH: City of Moraine investigating claimed cyberattack</title>
+      <link>https://databreaches.net/2026/12/17/oh-city-of-moraine-investigating-claimed-cyberattack/</link>
+      <description>Dayton 24/7 reports in Ohio: The City of Moraine says it is investigating a cybersecurity incident and has not yet determined whether sensitive or personal information was accessed. In a statement released Dec. 16, the city said it disconnected affected systems, hired outside cybersecurity specialists and notified the appropriate regulatory authorities after identifying the activity....
+
+// Category: breach // Severity: info // Sector: gov // Actor: Unattributed // Vector: Under investigation // Records (est.): 24 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/17/oh-city-of-moraine-investigating-claimed-cyberattack/</description>
+      <guid isPermaLink="false">obsidian-lake:item:6ec3609abf1a5677</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>gov</category>
+      <category>databreaches.net</category>
+      <pubDate>Thu, 17 Dec 2026 13:50:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>[SURVEILLANCE] House votes to extend powerful surveillance law, but faces obstacles in Senate</title>
+      <link>https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate</link>
+      <description>The six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) cleared the chamber in a 333-88 vote, teeing up a major test for the Democrat-controlled Congress next year.
+
+// Category: surveillance // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 702 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate</description>
+      <guid isPermaLink="false">obsidian-lake:item:eb8595599a0a3341</guid>
+      <category>surveillance</category>
+      <category>info</category>
+      <category>other</category>
+      <category>therecord</category>
+      <pubDate>Thu, 17 Dec 2026 14:59:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

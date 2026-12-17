@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 04:54:12 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:28:30 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -339,32 +339,6 @@
       <category>other</category>
       <category>upguard</category>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] Insurance giant MetLife discloses breach of groups benefits portals</title>
-      <link>https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/</link>
-      <description>MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]
-
-// Category: breach // Severity: info // Sector: finance // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: bleepingcomputer // Original: https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/</description>
-      <guid isPermaLink="false">obsidian-lake:item:1a7483ef2441f018</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>finance</category>
-      <category>bleepingcomputer</category>
-      <pubDate>Wed, 16 Dec 2026 07:19:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] CISA: Ransomware gangs now exploiting VMware auth bypass flaw</title>
-      <link>https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/</link>
-      <description>Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]
-
-// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Ransomware // Records (est.): 0 // $ (est.): $0 // Source: bleepingcomputer // Original: https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/</description>
-      <guid isPermaLink="false">obsidian-lake:item:cebddd228adceee1</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>other</category>
-      <category>bleepingcomputer</category>
-      <pubDate>Wed, 16 Dec 2026 08:29:14 +0000</pubDate>
     </item>
     <item>
       <title>[BREACH · INFO] Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents</title>

@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 06:17:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:11:20 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -354,19 +354,6 @@
       <pubDate>Wed, 16 Dec 2026 22:54:34 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] US Justice Department confirms cyberattack amid AI hacking wave</title>
-      <link>https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/</link>
-      <description>The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]
-
-// Category: breach // Severity: info // Sector: gov // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: bleepingcomputer // Original: https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/</description>
-      <guid isPermaLink="false">obsidian-lake:item:25817a02b56c0938</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>gov</category>
-      <category>bleepingcomputer</category>
-      <pubDate>Thu, 17 Dec 2026 01:34:34 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] US Justice Department Reportedly Hacked via NemesIIS Vulnerability</title>
       <link>https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/</link>
       <description>&lt;p&gt;Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases.&lt;/p&gt;
@@ -392,19 +379,6 @@
       <category>gov</category>
       <category>databreaches.net</category>
       <pubDate>Thu, 17 Dec 2026 13:50:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>[SURVEILLANCE] House votes to extend powerful surveillance law, but faces obstacles in Senate</title>
-      <link>https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate</link>
-      <description>The six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) cleared the chamber in a 333-88 vote, teeing up a major test for the Democrat-controlled Congress next year.
-
-// Category: surveillance // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 702 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate</description>
-      <guid isPermaLink="false">obsidian-lake:item:eb8595599a0a3341</guid>
-      <category>surveillance</category>
-      <category>info</category>
-      <category>other</category>
-      <category>therecord</category>
-      <pubDate>Thu, 17 Dec 2026 14:59:00 +0000</pubDate>
     </item>
     <item>
       <title>[BREACH · CRITICAL] Switzerland Indicted Two Russian Nationals in 8Base Ransomware Investigation; They Admitted to Crimes</title>

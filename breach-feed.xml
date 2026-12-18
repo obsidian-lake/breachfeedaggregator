@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:11:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:16:42 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -231,76 +231,6 @@
       <pubDate>Wed, 02 Dec 2026 15:17:48 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · CRITICAL] Bigfork Valley Hospital Settles Class Action Data Breach Lawsuit</title>
-      <link>https://www.hipaajournal.com/bifork-valley-hospital-data-breach-settlement/</link>
-      <description>&lt;p&gt;Northern Itasca Hospital District, doing business as Bigfork Valley Hospital in Minnesota, has agreed to settle a class action lawsuit [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/bifork-valley-hospital-data-breach-settlement/"&gt;Bigfork Valley Hospital Settles Class Action Data Breach Lawsuit&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: critical // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/bifork-valley-hospital-data-breach-settlement/</description>
-      <guid isPermaLink="false">obsidian-lake:item:d8ffff16cb41903f</guid>
-      <category>breach</category>
-      <category>critical</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Mon, 14 Dec 2026 16:35:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] HIPAA Violation Cases: Types &amp; Consequences</title>
-      <link>https://www.hipaajournal.com/hipaa-violation-cases/</link>
-      <description>&lt;p&gt;HIPAA violation cases are compliance investigations that result from a data breach being reported to the Department of Health and [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/hipaa-violation-cases/"&gt;HIPAA Violation Cases: Types &amp;#038; Consequences&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/hipaa-violation-cases/</description>
-      <guid isPermaLink="false">obsidian-lake:item:14ba8a8395ea1048</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Mon, 14 Dec 2026 23:17:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] Healthcare Data Breach Statistics – Updated for 2026</title>
-      <link>https://www.hipaajournal.com/healthcare-data-breach-statistics/</link>
-      <description>&lt;p&gt;The HIPAA Journal has compiled healthcare data breach statistics from October 2009, when the Department of Health and Human Services [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/healthcare-data-breach-statistics/"&gt;Healthcare Data Breach Statistics &amp;#8211; Updated for 2026&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/healthcare-data-breach-statistics/</description>
-      <guid isPermaLink="false">obsidian-lake:item:f4b11226d1117c50</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Tue, 15 Dec 2026 07:30:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] Praxis EMR Listed by Three Threat Groups; Three More Ransomware Attacks Confirmed</title>
-      <link>https://www.hipaajournal.com/southwest-orthopedic-praxis-emr-green-clinic-greater-mental-health-ny-data-breaches/</link>
-      <description>&lt;p&gt;Four healthcare organizations have recently reported cybersecurity incidents that potentially involved unauthorized access to patient data. Ransomware groups have claimed [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/southwest-orthopedic-praxis-emr-green-clinic-greater-mental-health-ny-data-breaches/"&gt;Praxis EMR Listed by Three Threat Groups; Three More Ransomware Attacks Confirmed&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Ransomware // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/southwest-orthopedic-praxis-emr-green-clinic-greater-mental-health-ny-data-breaches/</description>
-      <guid isPermaLink="false">obsidian-lake:item:650d11e7b74e1f76</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Tue, 15 Dec 2026 17:15:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] International Law Enforcement Operation Disrupts Akira Ransomware Group</title>
-      <link>https://www.hipaajournal.com/akira-ransomware-group-disruption/</link>
-      <description>&lt;p&gt;An international law enforcement operation dubbed “Operation Dystopia” has disrupted the infrastructure of the Akira ransomware group. Akira is a [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/akira-ransomware-group-disruption/"&gt;International Law Enforcement Operation Disrupts Akira Ransomware Group&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Akira // Vector: Ransomware // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/akira-ransomware-group-disruption/</description>
-      <guid isPermaLink="false">obsidian-lake:item:e9bbbe82406d7cb7</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Tue, 15 Dec 2026 19:11:03 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · HIGH] One Hop From the Palace: What the Changi Breach Reveals About the Systems That Move Us</title>
       <link>https://www.upguard.com/labs/commentary/one-hop-from-the-palace-changi-breach</link>
       <description>Changi Airport lost passport data for 1.7 million passengers the same day a researcher showed royals' passports exposed by visa portals. International travel is only as secure as its weakest node.
@@ -314,58 +244,32 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] EU and UK issue fresh cyber sanctions</title>
-      <link>https://databreaches.net/2026/12/16/eu-and-uk-issue-fresh-cyber-sanctions/</link>
-      <description>Catalin Cimpanu reports: The EU and the UK on Monday both imposed separate sanctions on Iranian and Russian hackers, respectively, for cyberattacks that resulted in pretty serious consequences this year. The UK sanctioned FSB Center 16, a notorious cyberintelligence arm of the Russian Federal Security Service. UK officials said FSB cyber units hacked &amp;#8220;a target...
+      <title>[BREACH · INFO] Healthcare Data Breach Report by HIPAA Journal</title>
+      <link>https://www.hipaajournal.com/healthcare-data-breach-report-by-hipaa-journal/</link>
+      <description>&lt;p&gt;The primary Healthcare Data Breach Report by HIPAA Journal analyzes and identifies trends in breaches of 500 or more records [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/healthcare-data-breach-report-by-hipaa-journal/"&gt;Healthcare Data Breach Report by HIPAA Journal&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
 
-// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,220 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/16/eu-and-uk-issue-fresh-cyber-sanctions/</description>
-      <guid isPermaLink="false">obsidian-lake:item:416088a0a9bc32e9</guid>
+// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/healthcare-data-breach-report-by-hipaa-journal/</description>
+      <guid isPermaLink="false">obsidian-lake:item:9f3bdfe0e95c140a</guid>
       <category>breach</category>
       <category>info</category>
-      <category>other</category>
-      <category>databreaches.net</category>
-      <pubDate>Wed, 16 Dec 2026 15:09:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · HIGH] CareCloud Agrees to Pay $4 Million to Settle Class Action Data Breach Litigation</title>
-      <link>https://www.hipaajournal.com/carecloud-data-breach-settlement/</link>
-      <description>&lt;p&gt;CareCloud, a cloud-based electronic health records vendor, has told the U.S. Securities and Exchange Commission that it has agreed to [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/carecloud-data-breach-settlement/"&gt;CareCloud Agrees to Pay $4 Million to Settle Class Action Data Breach Litigation&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: high // Sector: healthcare // Actor: Unattributed // Vector: 3rd-party / supply chain // Records (est.): 4,000,000 // $ (est.): $4,000,000 // Source: hipaajournal // Original: https://www.hipaajournal.com/carecloud-data-breach-settlement/</description>
-      <guid isPermaLink="false">obsidian-lake:item:547ef0e67d58ad6e</guid>
-      <category>breach</category>
-      <category>high</category>
       <category>healthcare</category>
       <category>hipaajournal</category>
-      <pubDate>Wed, 16 Dec 2026 15:35:37 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 17:32:45 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] Exclusive: Two small school districts hacked and leaked; access allegedly linked to credentials found on infostealer logs</title>
-      <link>https://databreaches.net/2026/12/16/exclusive-two-small-school-districts-hacked-and-leaked-access-allegedly-linked-to-credentials-found-on-infostealer-logs/</link>
-      <description>On December 11, a new forum user on a clearnet hacking forum leaked data purportedly from Wellsville USD 289 in Kansas. The user claimed: this breach was done by me on 2026/12/2 and contains the full SIS databases for wellsville middle school, elementary school and high school -all student personal info (names, contact info, addresses,...
+      <title>[BREACH · INFO] Healthcare Data Breach Statistics – Updated for 2026</title>
+      <link>https://www.hipaajournal.com/healthcare-data-breach-statistics/</link>
+      <description>&lt;p&gt;The HIPAA Journal has compiled healthcare data breach statistics from October 2009, when the Department of Health and Human Services [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/healthcare-data-breach-statistics/"&gt;Healthcare Data Breach Statistics &amp;#8211; Updated for 2026&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
 
-// Category: breach // Severity: info // Sector: education // Actor: Unattributed // Vector: Credential abuse // Records (est.): 2,026 // $ (est.): $289 // Source: databreaches.net // Original: https://databreaches.net/2026/12/16/exclusive-two-small-school-districts-hacked-and-leaked-access-allegedly-linked-to-credentials-found-on-infostealer-logs/</description>
-      <guid isPermaLink="false">obsidian-lake:item:dab60bc63ad9a32b</guid>
+// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/healthcare-data-breach-statistics/</description>
+      <guid isPermaLink="false">obsidian-lake:item:f4b11226d1117c50</guid>
       <category>breach</category>
       <category>info</category>
-      <category>education</category>
-      <category>databreaches.net</category>
-      <pubDate>Wed, 16 Dec 2026 22:54:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] US Justice Department Reportedly Hacked via NemesIIS Vulnerability</title>
-      <link>https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/</link>
-      <description>&lt;p&gt;Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"&gt;US Justice Department Reportedly Hacked via NemesIIS Vulnerability&lt;/a&gt; appeared first on &lt;a href="https://www.securityweek.com"&gt;SecurityWeek&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: securityweek // Original: https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/</description>
-      <guid isPermaLink="false">obsidian-lake:item:f89e7bac59e6afbd</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>other</category>
-      <category>securityweek</category>
-      <pubDate>Thu, 17 Dec 2026 12:34:51 +0000</pubDate>
+      <category>healthcare</category>
+      <category>hipaajournal</category>
+      <pubDate>Thu, 17 Dec 2026 07:30:48 +0000</pubDate>
     </item>
     <item>
       <title>[BREACH · INFO] OH: City of Moraine investigating claimed cyberattack</title>
@@ -405,6 +309,60 @@
       <category>healthcare</category>
       <category>databreaches.net</category>
       <pubDate>Fri, 18 Dec 2026 00:45:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] HIPAA Violation Cases: Types &amp; Consequences</title>
+      <link>https://www.hipaajournal.com/hipaa-violation-cases/</link>
+      <description>&lt;p&gt;HIPAA violation cases are compliance investigations that result from a data breach being reported to the Department of Health and [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/hipaa-violation-cases/"&gt;HIPAA Violation Cases: Types &amp;#038; Consequences&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/hipaa-violation-cases/</description>
+      <guid isPermaLink="false">obsidian-lake:item:14ba8a8395ea1048</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>healthcare</category>
+      <category>hipaajournal</category>
+      <pubDate>Fri, 18 Dec 2026 06:17:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · CRITICAL] AT&amp;T pays $59M to settle lawsuits over data breaches after hackers took 39M Social Security numbers and call logs</title>
+      <link>https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/</link>
+      <description>Reuters and David Shepardson report: AT&amp;#38;T on Thursday agreed to a $59 million settlement with 43 state attorneys general to resolve allegations the telecom firm failed to protect its customers’ personal information from two major data breaches. The states — led by Illinois, Maryland, New York and Texas — said the breaches exposed tens of...
+
+// Category: breach // Severity: critical // Sector: telecom // Actor: Unattributed // Vector: Under investigation // Records (est.): 59,000,000 // $ (est.): $59,000,000 // Source: databreaches.net // Original: https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/</description>
+      <guid isPermaLink="false">obsidian-lake:item:15b5ed0ee244292d</guid>
+      <category>breach</category>
+      <category>critical</category>
+      <category>telecom</category>
+      <category>databreaches.net</category>
+      <pubDate>Fri, 18 Dec 2026 14:00:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] US State Department takes some systems offline following ‘potential security incident,’ internal memo shows</title>
+      <link>https://databreaches.net/2026/12/18/us-state-department-takes-some-systems-offline-following-potential-security-incident-internal-memo-shows/</link>
+      <description>Raphael Satter and Humeyra Pamuk report: The US State Department has taken some of its systems offline following a &amp;#8220;potential security incident,&amp;#8221; according to an internal memo seen by Reuters on Thursday. The State Department&amp;#8217;s Cyber ‌Incident Response Team was investigating, the memo said, adding that the affected systems would remain deactivated &amp;#8220;while investigation and...
+
+// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,221 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/18/us-state-department-takes-some-systems-offline-following-potential-security-incident-internal-memo-shows/</description>
+      <guid isPermaLink="false">obsidian-lake:item:e62225f43366f192</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>other</category>
+      <category>databreaches.net</category>
+      <pubDate>Fri, 18 Dec 2026 14:07:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] October 2026 Healthcare Data Breach Report</title>
+      <link>https://www.hipaajournal.com/october-2026-healthcare-data-breach-report/</link>
+      <description>&lt;p&gt;The U.S. Department of Health and Human Services (HHS) Office for Civil Rights (OCR) data breach portal shows that in [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/october-2026-healthcare-data-breach-report/"&gt;October 2026 Healthcare Data Breach Report&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/october-2026-healthcare-data-breach-report/</description>
+      <guid isPermaLink="false">obsidian-lake:item:e081960c39b21921</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>healthcare</category>
+      <category>hipaajournal</category>
+      <pubDate>Fri, 18 Dec 2026 15:53:41 +0000</pubDate>
     </item>
   </channel>
 </rss>

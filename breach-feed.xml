@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 12:57:59 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:30:35 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -272,19 +272,6 @@
       <pubDate>Thu, 17 Dec 2026 07:30:48 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] OH: City of Moraine investigating claimed cyberattack</title>
-      <link>https://databreaches.net/2026/12/17/oh-city-of-moraine-investigating-claimed-cyberattack/</link>
-      <description>Dayton 24/7 reports in Ohio: The City of Moraine says it is investigating a cybersecurity incident and has not yet determined whether sensitive or personal information was accessed. In a statement released Dec. 16, the city said it disconnected affected systems, hired outside cybersecurity specialists and notified the appropriate regulatory authorities after identifying the activity....
-
-// Category: breach // Severity: info // Sector: gov // Actor: Unattributed // Vector: Under investigation // Records (est.): 24 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/17/oh-city-of-moraine-investigating-claimed-cyberattack/</description>
-      <guid isPermaLink="false">obsidian-lake:item:6ec3609abf1a5677</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>gov</category>
-      <category>databreaches.net</category>
-      <pubDate>Thu, 17 Dec 2026 13:50:29 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · CRITICAL] Switzerland Indicted Two Russian Nationals in 8Base Ransomware Investigation; They Admitted to Crimes</title>
       <link>https://databreaches.net/2026/12/17/switzerland-indicted-two-russian-nationals-in-8base-ransomware-investigation-they-admitted-to-crimes/</link>
       <description>The 420 reports: An international cybercrime investigation spanning Switzerland, Thailand, the United States and several other countries has reached a significant legal milestone. Swiss federal prosecutors have formally charged two Russian nationals suspected of belonging to the notorious 8Base ransomware network. The Office of the Attorney General of Switzerland announced the indictment on Thursday, December...
@@ -363,6 +350,19 @@
       <category>healthcare</category>
       <category>hipaajournal</category>
       <pubDate>Fri, 18 Dec 2026 15:53:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] AI Attack Tools are Making Margin Calls on Tech Debt</title>
+      <link>https://databreaches.net/2026/12/19/ai-attack-tools-are-making-margin-calls-on-tech-debt/</link>
+      <description>Brian Krebs reports: The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them...
+
+// Category: breach // Severity: info // Sector: gov // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/19/ai-attack-tools-are-making-margin-calls-on-tech-debt/</description>
+      <guid isPermaLink="false">obsidian-lake:item:abbbf7bcdb86ac69</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>gov</category>
+      <category>databreaches.net</category>
+      <pubDate>Sat, 19 Dec 2026 13:10:54 +0000</pubDate>
     </item>
   </channel>
 </rss>

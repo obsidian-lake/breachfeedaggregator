@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 17:30:35 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:56:21 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -270,19 +270,6 @@
       <category>healthcare</category>
       <category>hipaajournal</category>
       <pubDate>Thu, 17 Dec 2026 07:30:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · CRITICAL] Switzerland Indicted Two Russian Nationals in 8Base Ransomware Investigation; They Admitted to Crimes</title>
-      <link>https://databreaches.net/2026/12/17/switzerland-indicted-two-russian-nationals-in-8base-ransomware-investigation-they-admitted-to-crimes/</link>
-      <description>The 420 reports: An international cybercrime investigation spanning Switzerland, Thailand, the United States and several other countries has reached a significant legal milestone. Swiss federal prosecutors have formally charged two Russian nationals suspected of belonging to the notorious 8Base ransomware network. The Office of the Attorney General of Switzerland announced the indictment on Thursday, December...
-
-// Category: breach // Severity: critical // Sector: other // Actor: 8Base // Vector: Ransomware // Records (est.): 8,000,000,000 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/17/switzerland-indicted-two-russian-nationals-in-8base-ransomware-investigation-they-admitted-to-crimes/</description>
-      <guid isPermaLink="false">obsidian-lake:item:559fef13d0542f6f</guid>
-      <category>breach</category>
-      <category>critical</category>
-      <category>other</category>
-      <category>databreaches.net</category>
-      <pubDate>Thu, 17 Dec 2026 23:02:46 +0000</pubDate>
     </item>
     <item>
       <title>[BREACH · INFO] HHS Office for Civil Rights Settles Ransomware Investigation of Central Kentucky Radiology, PLLC</title>

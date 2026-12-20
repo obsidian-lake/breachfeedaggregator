@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 23:46:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 03:54:55 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -272,19 +272,6 @@
       <pubDate>Thu, 17 Dec 2026 07:30:48 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] HHS Office for Civil Rights Settles Ransomware Investigation of Central Kentucky Radiology, PLLC</title>
-      <link>https://databreaches.net/2026/12/17/hhs-office-for-civil-rights-settles-ransomware-investigation-of-central-kentucky-radiology-pllc/</link>
-      <description>Settlement Marks OCR’s 24th Ransomware Enforcement Action and 15th Enforcement Action in OCR’s Risk Analysis Initiative WASHINGTON, D.C.—DECEMBER 17, 2026—The United States Department of Health and Human Services (HHS) Oﬃce for Civil Rights (OCR) today announced a settlement with Central Kentucky Radiology, PLLC (CKR) concerning a potential violation of the Health Insurance Portability and Accountability...
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Ransomware // Records (est.): 2,026 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/17/hhs-office-for-civil-rights-settles-ransomware-investigation-of-central-kentucky-radiology-pllc/</description>
-      <guid isPermaLink="false">obsidian-lake:item:059f765cd2ebf61c</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>databreaches.net</category>
-      <pubDate>Fri, 18 Dec 2026 00:45:57 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] HIPAA Violation Cases: Types &amp; Consequences</title>
       <link>https://www.hipaajournal.com/hipaa-violation-cases/</link>
       <description>&lt;p&gt;HIPAA violation cases are compliance investigations that result from a data breach being reported to the Department of Health and [&amp;#8230;]&lt;/p&gt;
@@ -350,6 +337,19 @@
       <category>gov</category>
       <category>databreaches.net</category>
       <pubDate>Sat, 19 Dec 2026 13:10:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · HIGH] Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach</title>
+      <link>https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/</link>
+      <description>December 15, 2026 NEW YORK – New York Attorney General Letitia James today secured $1.1 million from Evolve Bank &amp;#38; Trust (Evolve) following a November 2023 data breach that impacted more than 900,000 New Yorkers. At the time of the breach, Evolve worked with financial technology companies to provide products and services to their customers...
+
+// Category: breach // Severity: high // Sector: finance // Actor: Unattributed // Vector: Under investigation // Records (est.): 1,100,000 // $ (est.): $1,100,000 // Source: databreaches.net // Original: https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/</description>
+      <guid isPermaLink="false">obsidian-lake:item:609d01dcc1868de2</guid>
+      <category>breach</category>
+      <category>high</category>
+      <category>finance</category>
+      <category>databreaches.net</category>
+      <pubDate>Sun, 20 Dec 2026 01:39:54 +0000</pubDate>
     </item>
   </channel>
 </rss>

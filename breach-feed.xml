@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 15:36:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:49:38 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -350,6 +350,19 @@
       <category>finance</category>
       <category>databreaches.net</category>
       <pubDate>Sun, 20 Dec 2026 01:39:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>[SURVEILLANCE] Senate approves FISA renewal, sending it to Trump</title>
+      <link>https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump</link>
+      <description>Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.
+
+// Category: surveillance // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 702 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump</description>
+      <guid isPermaLink="false">obsidian-lake:item:e31a255f46a91cf2</guid>
+      <category>surveillance</category>
+      <category>info</category>
+      <category>other</category>
+      <category>therecord</category>
+      <pubDate>Sun, 20 Dec 2026 16:43:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

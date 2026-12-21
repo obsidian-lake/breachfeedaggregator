@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:30:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:41:04 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -244,20 +244,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] Healthcare Data Breach Report by HIPAA Journal</title>
-      <link>https://www.hipaajournal.com/healthcare-data-breach-report-by-hipaa-journal/</link>
-      <description>&lt;p&gt;The primary Healthcare Data Breach Report by HIPAA Journal analyzes and identifies trends in breaches of 500 or more records [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/healthcare-data-breach-report-by-hipaa-journal/"&gt;Healthcare Data Breach Report by HIPAA Journal&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/healthcare-data-breach-report-by-hipaa-journal/</description>
-      <guid isPermaLink="false">obsidian-lake:item:9f3bdfe0e95c140a</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Wed, 16 Dec 2026 17:32:45 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] Healthcare Data Breach Statistics – Updated for 2026</title>
       <link>https://www.hipaajournal.com/healthcare-data-breach-statistics/</link>
       <description>&lt;p&gt;The HIPAA Journal has compiled healthcare data breach statistics from October 2009, when the Department of Health and Human Services [&amp;#8230;]&lt;/p&gt;
@@ -284,32 +270,6 @@
       <category>healthcare</category>
       <category>hipaajournal</category>
       <pubDate>Fri, 18 Dec 2026 06:17:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · CRITICAL] AT&amp;T pays $59M to settle lawsuits over data breaches after hackers took 39M Social Security numbers and call logs</title>
-      <link>https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/</link>
-      <description>Reuters and David Shepardson report: AT&amp;#38;T on Thursday agreed to a $59 million settlement with 43 state attorneys general to resolve allegations the telecom firm failed to protect its customers’ personal information from two major data breaches. The states — led by Illinois, Maryland, New York and Texas — said the breaches exposed tens of...
-
-// Category: breach // Severity: critical // Sector: telecom // Actor: Unattributed // Vector: Under investigation // Records (est.): 59,000,000 // $ (est.): $59,000,000 // Source: databreaches.net // Original: https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/</description>
-      <guid isPermaLink="false">obsidian-lake:item:15b5ed0ee244292d</guid>
-      <category>breach</category>
-      <category>critical</category>
-      <category>telecom</category>
-      <category>databreaches.net</category>
-      <pubDate>Fri, 18 Dec 2026 14:00:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] US State Department takes some systems offline following ‘potential security incident,’ internal memo shows</title>
-      <link>https://databreaches.net/2026/12/18/us-state-department-takes-some-systems-offline-following-potential-security-incident-internal-memo-shows/</link>
-      <description>Raphael Satter and Humeyra Pamuk report: The US State Department has taken some of its systems offline following a &amp;#8220;potential security incident,&amp;#8221; according to an internal memo seen by Reuters on Thursday. The State Department&amp;#8217;s Cyber ‌Incident Response Team was investigating, the memo said, adding that the affected systems would remain deactivated &amp;#8220;while investigation and...
-
-// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,221 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/18/us-state-department-takes-some-systems-offline-following-potential-security-incident-internal-memo-shows/</description>
-      <guid isPermaLink="false">obsidian-lake:item:e62225f43366f192</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>other</category>
-      <category>databreaches.net</category>
-      <pubDate>Fri, 18 Dec 2026 14:07:54 +0000</pubDate>
     </item>
     <item>
       <title>[BREACH · INFO] October 2026 Healthcare Data Breach Report</title>
@@ -363,6 +323,74 @@
       <category>other</category>
       <category>therecord</category>
       <pubDate>Sun, 20 Dec 2026 16:43:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · CRITICAL] Premise Health Insider Data Theft Incident Affects 2.76M Patients</title>
+      <link>https://www.hipaajournal.com/premise-health-telecare-corp-enara-health-data-breaches/</link>
+      <description>&lt;p&gt;Premise Health Holding Corp has announced that a former employee copied patient data without authorization. Data security incidents have also [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/premise-health-telecare-corp-enara-health-data-breaches/"&gt;Premise Health Insider Data Theft Incident Affects 2.76M Patients&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: critical // Sector: healthcare // Actor: Unattributed // Vector: Insider // Records (est.): 2,760,000 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/premise-health-telecare-corp-enara-health-data-breaches/</description>
+      <guid isPermaLink="false">obsidian-lake:item:5471b7b337e70b8e</guid>
+      <category>breach</category>
+      <category>critical</category>
+      <category>healthcare</category>
+      <category>hipaajournal</category>
+      <pubDate>Mon, 21 Dec 2026 06:00:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · HIGH] Guitar Center Data Breach Hits Nearly 4.4 Million People</title>
+      <link>https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/</link>
+      <description>&lt;p&gt;Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"&gt;Guitar Center Data Breach Hits Nearly 4.4 Million People&lt;/a&gt; appeared first on &lt;a href="https://www.securityweek.com"&gt;SecurityWeek&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: high // Sector: finance // Actor: Unattributed // Vector: Under investigation // Records (est.): 4,400,000 // $ (est.): $0 // Source: securityweek // Original: https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/</description>
+      <guid isPermaLink="false">obsidian-lake:item:7db904db1f93916c</guid>
+      <category>breach</category>
+      <category>high</category>
+      <category>finance</category>
+      <category>securityweek</category>
+      <pubDate>Mon, 21 Dec 2026 09:50:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · CRITICAL] Attorney General James Secures $59 Million from AT&amp;T for Failing to Protect Customers from Two Major Data Breaches</title>
+      <link>https://databreaches.net/2026/12/21/attorney-general-james-secures-59-million-from-att-for-failing-to-protect-customers-from-two-major-data-breaches/</link>
+      <description>December 17, 2026 NEW YORK – New York Attorney General Letitia James today led a bipartisan coalition of 42 other attorneys general in securing $59 million from AT&amp;#38;T, Inc. (AT&amp;#38;T) to settle allegations that AT&amp;#38;T failed to protect its customers’ personal information from two major data breaches. The breaches exposed tens of millions of AT&amp;#38;T...
+
+// Category: breach // Severity: critical // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 59,000,000 // $ (est.): $59,000,000 // Source: databreaches.net // Original: https://databreaches.net/2026/12/21/attorney-general-james-secures-59-million-from-att-for-failing-to-protect-customers-from-two-major-data-breaches/</description>
+      <guid isPermaLink="false">obsidian-lake:item:d91c86bba073a1f4</guid>
+      <category>breach</category>
+      <category>critical</category>
+      <category>other</category>
+      <category>databreaches.net</category>
+      <pubDate>Mon, 21 Dec 2026 13:06:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · HIGH] Quest Diagnostics: 2.45 Million Individuals Affected by October 2026 Security Incident</title>
+      <link>https://www.hipaajournal.com/quest-diagnostics-october-2026-data-breach/</link>
+      <description>&lt;p&gt;Quest Diagnostics has confirmed that an October 2026 security incident exposed the personal and protected health information of approximately 2.45 [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/quest-diagnostics-october-2026-data-breach/"&gt;Quest Diagnostics: 2.45 Million Individuals Affected by October 2026 Security Incident&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: high // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 2,450,000 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/quest-diagnostics-october-2026-data-breach/</description>
+      <guid isPermaLink="false">obsidian-lake:item:5bd1bf73cd40d110</guid>
+      <category>breach</category>
+      <category>high</category>
+      <category>healthcare</category>
+      <category>hipaajournal</category>
+      <pubDate>Mon, 21 Dec 2026 13:15:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Why it took months — and a U.S. court deadline — for Navigate360 to warn victims of its hack</title>
+      <link>https://databreaches.net/2026/12/21/why-it-took-months-and-a-u-s-court-deadline-for-navigate360-to-warn-victims-of-its-hack/</link>
+      <description>Valérie Ouellet reports: Navigate360 was facing a court-set deadline and mounting judicial pressure when it publicly admitted on Oct. 23 it had been hacked, more than seven months after it discovered the breach in March, according to U.S. federal court filings obtained by CBC News. The Ohio-based company had been hired by Crime Stoppers programs...
+
+// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 360 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/21/why-it-took-months-and-a-u-s-court-deadline-for-navigate360-to-warn-victims-of-its-hack/</description>
+      <guid isPermaLink="false">obsidian-lake:item:270be81236ff3729</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>other</category>
+      <category>databreaches.net</category>
+      <pubDate>Mon, 21 Dec 2026 13:33:17 +0000</pubDate>
     </item>
   </channel>
 </rss>

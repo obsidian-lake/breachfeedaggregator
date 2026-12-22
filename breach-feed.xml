@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:30:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:38:59 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -244,20 +244,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] Healthcare Data Breach Statistics – Updated for 2026</title>
-      <link>https://www.hipaajournal.com/healthcare-data-breach-statistics/</link>
-      <description>&lt;p&gt;The HIPAA Journal has compiled healthcare data breach statistics from October 2009, when the Department of Health and Human Services [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/healthcare-data-breach-statistics/"&gt;Healthcare Data Breach Statistics &amp;#8211; Updated for 2026&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/healthcare-data-breach-statistics/</description>
-      <guid isPermaLink="false">obsidian-lake:item:f4b11226d1117c50</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Thu, 17 Dec 2026 07:30:48 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] HIPAA Violation Cases: Types &amp; Consequences</title>
       <link>https://www.hipaajournal.com/hipaa-violation-cases/</link>
       <description>&lt;p&gt;HIPAA violation cases are compliance investigations that result from a data breach being reported to the Department of Health and [&amp;#8230;]&lt;/p&gt;
@@ -379,6 +365,20 @@
       <pubDate>Tue, 22 Dec 2026 09:01:11 +0000</pubDate>
     </item>
     <item>
+      <title>[BREACH · CRITICAL] Abbott Notifies 14.5 Million Individuals About July 2026 Data Breach</title>
+      <link>https://www.hipaajournal.com/abbott-investigating-cyberattack-claims/</link>
+      <description>&lt;p&gt;Abbott has started mailing notification letters to individuals affected by a July 2026 cybersecurity incident. As The HIPAA Journal previously [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/abbott-investigating-cyberattack-claims/"&gt;Abbott Notifies 14.5 Million Individuals About July 2026 Data Breach&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: critical // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 14,500,000 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/abbott-investigating-cyberattack-claims/</description>
+      <guid isPermaLink="false">obsidian-lake:item:4d0e8750dfa2a8f2</guid>
+      <category>breach</category>
+      <category>critical</category>
+      <category>healthcare</category>
+      <category>hipaajournal</category>
+      <pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>[BREACH · INFO] Ivanti shuts down ITSM cloud services after AI-driven cyberattack</title>
       <link>https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/</link>
       <description>Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]
@@ -404,6 +404,19 @@
       <category>healthcare</category>
       <category>securityweek</category>
       <pubDate>Tue, 22 Dec 2026 12:18:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · CRITICAL] Guitar Center says 4.3 million had payment card info stolen during Black Friday breach</title>
+      <link>https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach</link>
+      <description>The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.
+
+// Category: breach // Severity: critical // Sector: finance // Actor: Unattributed // Vector: Under investigation // Records (est.): 27,000,000 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach</description>
+      <guid isPermaLink="false">obsidian-lake:item:8f586e49341d874e</guid>
+      <category>breach</category>
+      <category>critical</category>
+      <category>finance</category>
+      <category>therecord</category>
+      <pubDate>Tue, 22 Dec 2026 18:51:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

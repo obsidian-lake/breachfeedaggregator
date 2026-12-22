@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:42:52 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:30:15 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -299,19 +299,6 @@
       <pubDate>Sun, 20 Dec 2026 01:39:54 +0000</pubDate>
     </item>
     <item>
-      <title>[SURVEILLANCE] Senate approves FISA renewal, sending it to Trump</title>
-      <link>https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump</link>
-      <description>Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.
-
-// Category: surveillance // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 702 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump</description>
-      <guid isPermaLink="false">obsidian-lake:item:e31a255f46a91cf2</guid>
-      <category>surveillance</category>
-      <category>info</category>
-      <category>other</category>
-      <category>therecord</category>
-      <pubDate>Sun, 20 Dec 2026 16:43:00 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · CRITICAL] Premise Health Insider Data Theft Incident Affects 2.76M Patients</title>
       <link>https://www.hipaajournal.com/premise-health-telecare-corp-enara-health-data-breaches/</link>
       <description>&lt;p&gt;Premise Health Holding Corp has announced that a former employee copied patient data without authorization. Data security incidents have also [&amp;#8230;]&lt;/p&gt;
@@ -324,20 +311,6 @@
       <category>healthcare</category>
       <category>hipaajournal</category>
       <pubDate>Mon, 21 Dec 2026 06:00:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · HIGH] Guitar Center Data Breach Hits Nearly 4.4 Million People</title>
-      <link>https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/</link>
-      <description>&lt;p&gt;Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"&gt;Guitar Center Data Breach Hits Nearly 4.4 Million People&lt;/a&gt; appeared first on &lt;a href="https://www.securityweek.com"&gt;SecurityWeek&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: high // Sector: finance // Actor: Unattributed // Vector: Under investigation // Records (est.): 4,400,000 // $ (est.): $0 // Source: securityweek // Original: https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/</description>
-      <guid isPermaLink="false">obsidian-lake:item:7db904db1f93916c</guid>
-      <category>breach</category>
-      <category>high</category>
-      <category>finance</category>
-      <category>securityweek</category>
-      <pubDate>Mon, 21 Dec 2026 09:50:31 +0000</pubDate>
     </item>
     <item>
       <title>[BREACH · CRITICAL] Attorney General James Secures $59 Million from AT&amp;T for Failing to Protect Customers from Two Major Data Breaches</title>
@@ -391,6 +364,46 @@
       <category>gov</category>
       <category>krebsonsecurity</category>
       <pubDate>Mon, 21 Dec 2026 23:05:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] US charges ShinyHunters members with operating BreachForums hacker forum</title>
+      <link>https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/</link>
+      <description>The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]
+
+// Category: breach // Severity: info // Sector: gov // Actor: ShinyHunters // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: bleepingcomputer // Original: https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/</description>
+      <guid isPermaLink="false">obsidian-lake:item:d036d4c5678e5c39</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>gov</category>
+      <category>bleepingcomputer</category>
+      <pubDate>Tue, 22 Dec 2026 09:01:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Ivanti shuts down ITSM cloud services after AI-driven cyberattack</title>
+      <link>https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/</link>
+      <description>Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]
+
+// Category: breach // Severity: info // Sector: tech // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: bleepingcomputer // Original: https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/</description>
+      <guid isPermaLink="false">obsidian-lake:item:5c9dde347603a288</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>tech</category>
+      <category>bleepingcomputer</category>
+      <pubDate>Tue, 22 Dec 2026 11:11:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · MEDIUM] Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners</title>
+      <link>https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/</link>
+      <description>&lt;p&gt;AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/"&gt;Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners&lt;/a&gt; appeared first on &lt;a href="https://www.securityweek.com"&gt;SecurityWeek&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: medium // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 65,000 // $ (est.): $0 // Source: securityweek // Original: https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/</description>
+      <guid isPermaLink="false">obsidian-lake:item:7a0b33dbb76eeb21</guid>
+      <category>breach</category>
+      <category>medium</category>
+      <category>healthcare</category>
+      <category>securityweek</category>
+      <pubDate>Tue, 22 Dec 2026 12:18:55 +0000</pubDate>
     </item>
   </channel>
 </rss>

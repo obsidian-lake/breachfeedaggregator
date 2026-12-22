@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 19:41:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:58:46 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -286,19 +286,6 @@
       <pubDate>Fri, 18 Dec 2026 15:53:41 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] AI Attack Tools are Making Margin Calls on Tech Debt</title>
-      <link>https://databreaches.net/2026/12/19/ai-attack-tools-are-making-margin-calls-on-tech-debt/</link>
-      <description>Brian Krebs reports: The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them...
-
-// Category: breach // Severity: info // Sector: gov // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/19/ai-attack-tools-are-making-margin-calls-on-tech-debt/</description>
-      <guid isPermaLink="false">obsidian-lake:item:abbbf7bcdb86ac69</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>gov</category>
-      <category>databreaches.net</category>
-      <pubDate>Sat, 19 Dec 2026 13:10:54 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · HIGH] Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach</title>
       <link>https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/</link>
       <description>December 15, 2026 NEW YORK – New York Attorney General Letitia James today secured $1.1 million from Evolve Bank &amp;#38; Trust (Evolve) following a November 2023 data breach that impacted more than 900,000 New Yorkers. At the time of the breach, Evolve worked with financial technology companies to provide products and services to their customers...
@@ -391,6 +378,19 @@
       <category>other</category>
       <category>databreaches.net</category>
       <pubDate>Mon, 21 Dec 2026 13:33:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</title>
+      <link>https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/</link>
+      <description>The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.
+
+// Category: breach // Severity: info // Sector: gov // Actor: ShinyHunters // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: krebsonsecurity // Original: https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/</description>
+      <guid isPermaLink="false">obsidian-lake:item:595e0c4c4c867dee</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>gov</category>
+      <category>krebsonsecurity</category>
+      <pubDate>Mon, 21 Dec 2026 23:05:56 +0000</pubDate>
     </item>
   </channel>
 </rss>

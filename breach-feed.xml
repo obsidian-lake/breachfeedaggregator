@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:20:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:26:48 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -299,19 +299,6 @@
       <pubDate>Mon, 21 Dec 2026 23:05:56 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] US charges ShinyHunters members with operating BreachForums hacker forum</title>
-      <link>https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/</link>
-      <description>The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]
-
-// Category: breach // Severity: info // Sector: gov // Actor: ShinyHunters // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: bleepingcomputer // Original: https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/</description>
-      <guid isPermaLink="false">obsidian-lake:item:d036d4c5678e5c39</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>gov</category>
-      <category>bleepingcomputer</category>
-      <pubDate>Tue, 22 Dec 2026 09:01:11 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · CRITICAL] Abbott Notifies 14.5 Million Individuals About July 2026 Data Breach</title>
       <link>https://www.hipaajournal.com/abbott-investigating-cyberattack-claims/</link>
       <description>&lt;p&gt;Abbott has started mailing notification letters to individuals affected by a July 2026 cybersecurity incident. As The HIPAA Journal previously [&amp;#8230;]&lt;/p&gt;
@@ -324,19 +311,6 @@
       <category>healthcare</category>
       <category>hipaajournal</category>
       <pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] Ivanti shuts down ITSM cloud services after AI-driven cyberattack</title>
-      <link>https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/</link>
-      <description>Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]
-
-// Category: breach // Severity: info // Sector: tech // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: bleepingcomputer // Original: https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/</description>
-      <guid isPermaLink="false">obsidian-lake:item:5c9dde347603a288</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>tech</category>
-      <category>bleepingcomputer</category>
-      <pubDate>Tue, 22 Dec 2026 11:11:31 +0000</pubDate>
     </item>
     <item>
       <title>[BREACH · CRITICAL] Guitar Center says 4.3 million had payment card info stolen during Black Friday breach</title>
@@ -390,6 +364,19 @@
       <category>gov</category>
       <category>databreaches.net</category>
       <pubDate>Wed, 23 Dec 2026 12:29:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · HIGH] City of Omaha confirms ransomware attack as states declare cyber emergencies</title>
+      <link>https://therecord.media/omaha-cyberattack-ransomware-nebraska</link>
+      <description>The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.
+
+// Category: breach // Severity: high // Sector: gov // Actor: Unattributed // Vector: Ransomware // Records (est.): 500,000 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/omaha-cyberattack-ransomware-nebraska</description>
+      <guid isPermaLink="false">obsidian-lake:item:0754c253199f9fae</guid>
+      <category>breach</category>
+      <category>high</category>
+      <category>gov</category>
+      <category>therecord</category>
+      <pubDate>Wed, 23 Dec 2026 20:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

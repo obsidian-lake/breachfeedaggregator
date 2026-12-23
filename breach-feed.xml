@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:39:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:20:08 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -244,20 +244,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] HIPAA Violation Cases: Types &amp; Consequences</title>
-      <link>https://www.hipaajournal.com/hipaa-violation-cases/</link>
-      <description>&lt;p&gt;HIPAA violation cases are compliance investigations that result from a data breach being reported to the Department of Health and [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/hipaa-violation-cases/"&gt;HIPAA Violation Cases: Types &amp;#038; Consequences&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/hipaa-violation-cases/</description>
-      <guid isPermaLink="false">obsidian-lake:item:14ba8a8395ea1048</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Fri, 18 Dec 2026 06:17:33 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] October 2026 Healthcare Data Breach Report</title>
       <link>https://www.hipaajournal.com/october-2026-healthcare-data-breach-report/</link>
       <description>&lt;p&gt;The U.S. Department of Health and Human Services (HHS) Office for Civil Rights (OCR) data breach portal shows that in [&amp;#8230;]&lt;/p&gt;
@@ -270,19 +256,6 @@
       <category>healthcare</category>
       <category>hipaajournal</category>
       <pubDate>Fri, 18 Dec 2026 15:53:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · HIGH] Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach</title>
-      <link>https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/</link>
-      <description>December 15, 2026 NEW YORK – New York Attorney General Letitia James today secured $1.1 million from Evolve Bank &amp;#38; Trust (Evolve) following a November 2023 data breach that impacted more than 900,000 New Yorkers. At the time of the breach, Evolve worked with financial technology companies to provide products and services to their customers...
-
-// Category: breach // Severity: high // Sector: finance // Actor: Unattributed // Vector: Under investigation // Records (est.): 1,100,000 // $ (est.): $1,100,000 // Source: databreaches.net // Original: https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/</description>
-      <guid isPermaLink="false">obsidian-lake:item:609d01dcc1868de2</guid>
-      <category>breach</category>
-      <category>high</category>
-      <category>finance</category>
-      <category>databreaches.net</category>
-      <pubDate>Sun, 20 Dec 2026 01:39:54 +0000</pubDate>
     </item>
     <item>
       <title>[BREACH · CRITICAL] Premise Health Insider Data Theft Incident Affects 2.76M Patients</title>
@@ -299,19 +272,6 @@
       <pubDate>Mon, 21 Dec 2026 06:00:08 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · CRITICAL] Attorney General James Secures $59 Million from AT&amp;T for Failing to Protect Customers from Two Major Data Breaches</title>
-      <link>https://databreaches.net/2026/12/21/attorney-general-james-secures-59-million-from-att-for-failing-to-protect-customers-from-two-major-data-breaches/</link>
-      <description>December 17, 2026 NEW YORK – New York Attorney General Letitia James today led a bipartisan coalition of 42 other attorneys general in securing $59 million from AT&amp;#38;T, Inc. (AT&amp;#38;T) to settle allegations that AT&amp;#38;T failed to protect its customers’ personal information from two major data breaches. The breaches exposed tens of millions of AT&amp;#38;T...
-
-// Category: breach // Severity: critical // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 59,000,000 // $ (est.): $59,000,000 // Source: databreaches.net // Original: https://databreaches.net/2026/12/21/attorney-general-james-secures-59-million-from-att-for-failing-to-protect-customers-from-two-major-data-breaches/</description>
-      <guid isPermaLink="false">obsidian-lake:item:d91c86bba073a1f4</guid>
-      <category>breach</category>
-      <category>critical</category>
-      <category>other</category>
-      <category>databreaches.net</category>
-      <pubDate>Mon, 21 Dec 2026 13:06:52 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · HIGH] Quest Diagnostics: 2.45 Million Individuals Affected by October 2026 Security Incident</title>
       <link>https://www.hipaajournal.com/quest-diagnostics-october-2026-data-breach/</link>
       <description>&lt;p&gt;Quest Diagnostics has confirmed that an October 2026 security incident exposed the personal and protected health information of approximately 2.45 [&amp;#8230;]&lt;/p&gt;
@@ -324,19 +284,6 @@
       <category>healthcare</category>
       <category>hipaajournal</category>
       <pubDate>Mon, 21 Dec 2026 13:15:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] Why it took months — and a U.S. court deadline — for Navigate360 to warn victims of its hack</title>
-      <link>https://databreaches.net/2026/12/21/why-it-took-months-and-a-u-s-court-deadline-for-navigate360-to-warn-victims-of-its-hack/</link>
-      <description>Valérie Ouellet reports: Navigate360 was facing a court-set deadline and mounting judicial pressure when it publicly admitted on Oct. 23 it had been hacked, more than seven months after it discovered the breach in March, according to U.S. federal court filings obtained by CBC News. The Ohio-based company had been hired by Crime Stoppers programs...
-
-// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 360 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/21/why-it-took-months-and-a-u-s-court-deadline-for-navigate360-to-warn-victims-of-its-hack/</description>
-      <guid isPermaLink="false">obsidian-lake:item:270be81236ff3729</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>other</category>
-      <category>databreaches.net</category>
-      <pubDate>Mon, 21 Dec 2026 13:33:17 +0000</pubDate>
     </item>
     <item>
       <title>[BREACH · INFO] Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</title>
@@ -392,20 +339,6 @@
       <pubDate>Tue, 22 Dec 2026 11:11:31 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · MEDIUM] Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners</title>
-      <link>https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/</link>
-      <description>&lt;p&gt;AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/"&gt;Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners&lt;/a&gt; appeared first on &lt;a href="https://www.securityweek.com"&gt;SecurityWeek&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: medium // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 65,000 // $ (est.): $0 // Source: securityweek // Original: https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/</description>
-      <guid isPermaLink="false">obsidian-lake:item:7a0b33dbb76eeb21</guid>
-      <category>breach</category>
-      <category>medium</category>
-      <category>healthcare</category>
-      <category>securityweek</category>
-      <pubDate>Tue, 22 Dec 2026 12:18:55 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · CRITICAL] Guitar Center says 4.3 million had payment card info stolen during Black Friday breach</title>
       <link>https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach</link>
       <description>The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.
@@ -417,6 +350,46 @@
       <category>finance</category>
       <category>therecord</category>
       <pubDate>Tue, 22 Dec 2026 18:51:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Orlando Health Discloses Cyber Incident Affecting Florida and Alabama Hospitals</title>
+      <link>https://www.hipaajournal.com/orlando-health-cyber-incident/</link>
+      <description>&lt;p&gt;Orlando Health has experienced a cyber incident that has affected its electronic systems and phone lines. Data breaches have been [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/orlando-health-cyber-incident/"&gt;Orlando Health Discloses Cyber Incident Affecting Florida and Alabama Hospitals&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/orlando-health-cyber-incident/</description>
+      <guid isPermaLink="false">obsidian-lake:item:a10543014e5491bb</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>healthcare</category>
+      <category>hipaajournal</category>
+      <pubDate>Wed, 23 Dec 2026 11:00:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Ivanti shuts down ITSM cloud services after AI-driven cyberattack</title>
+      <link>https://databreaches.net/2026/12/23/ivanti-shuts-down-itsm-cloud-services-after-ai-driven-cyberattack/</link>
+      <description>Sergiu Gatlan reports: Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. After Ivanti implemented earlier restrictions (including VPN/service lockouts and access limits) to contain the attack first detected on Thursday, the malicious activity spread to other environments...
+
+// Category: breach // Severity: info // Sector: tech // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/23/ivanti-shuts-down-itsm-cloud-services-after-ai-driven-cyberattack/</description>
+      <guid isPermaLink="false">obsidian-lake:item:39a9bf268834a772</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>tech</category>
+      <category>databreaches.net</category>
+      <pubDate>Wed, 23 Dec 2026 12:29:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Kansas Governor Laura Kelly Issues Disaster Declaration, Executive Order in Response to Cyberattack</title>
+      <link>https://databreaches.net/2026/12/23/kansas-governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack/</link>
+      <description>From the office of Kansas Governor Laura Kelly: Post Date:12/21/2026 11:03 AM TOPEKA – On Monday, December 21, Governor Laura Kelly proclaimed a state of disaster emergency declaration and issued an executive order in response to the recent AI-driven cyberattack on the Kansas Department of Labor (KDOL). The state of disaster and executive order suspends...
+
+// Category: breach // Severity: info // Sector: gov // Actor: Unattributed // Vector: Under investigation // Records (est.): 2,026 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/23/kansas-governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack/</description>
+      <guid isPermaLink="false">obsidian-lake:item:2bd094c5fe6c11d3</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>gov</category>
+      <category>databreaches.net</category>
+      <pubDate>Wed, 23 Dec 2026 12:29:35 +0000</pubDate>
     </item>
   </channel>
 </rss>

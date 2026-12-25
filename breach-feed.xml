@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:39:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 16:17:07 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -325,19 +325,6 @@
       <category>healthcare</category>
       <category>hipaajournal</category>
       <pubDate>Wed, 23 Dec 2026 11:00:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] Kansas Governor Laura Kelly Issues Disaster Declaration, Executive Order in Response to Cyberattack</title>
-      <link>https://databreaches.net/2026/12/23/kansas-governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack/</link>
-      <description>From the office of Kansas Governor Laura Kelly: Post Date:12/21/2026 11:03 AM TOPEKA – On Monday, December 21, Governor Laura Kelly proclaimed a state of disaster emergency declaration and issued an executive order in response to the recent AI-driven cyberattack on the Kansas Department of Labor (KDOL). The state of disaster and executive order suspends...
-
-// Category: breach // Severity: info // Sector: gov // Actor: Unattributed // Vector: Under investigation // Records (est.): 2,026 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/23/kansas-governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack/</description>
-      <guid isPermaLink="false">obsidian-lake:item:2bd094c5fe6c11d3</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>gov</category>
-      <category>databreaches.net</category>
-      <pubDate>Wed, 23 Dec 2026 12:29:35 +0000</pubDate>
     </item>
     <item>
       <title>[BREACH · HIGH] City of Omaha confirms ransomware attack as states declare cyber emergencies</title>

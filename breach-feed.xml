@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 08:45:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 19:49:06 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -244,20 +244,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] October 2026 Healthcare Data Breach Report</title>
-      <link>https://www.hipaajournal.com/october-2026-healthcare-data-breach-report/</link>
-      <description>&lt;p&gt;The U.S. Department of Health and Human Services (HHS) Office for Civil Rights (OCR) data breach portal shows that in [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/october-2026-healthcare-data-breach-report/"&gt;October 2026 Healthcare Data Breach Report&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/october-2026-healthcare-data-breach-report/</description>
-      <guid isPermaLink="false">obsidian-lake:item:e081960c39b21921</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Fri, 18 Dec 2026 15:53:41 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · CRITICAL] Premise Health Insider Data Theft Incident Affects 2.76M Patients</title>
       <link>https://www.hipaajournal.com/premise-health-telecare-corp-enara-health-data-breaches/</link>
       <description>&lt;p&gt;Premise Health Holding Corp has announced that a former employee copied patient data without authorization. Data security incidents have also [&amp;#8230;]&lt;/p&gt;
@@ -327,32 +313,6 @@
       <pubDate>Wed, 23 Dec 2026 11:00:21 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · HIGH] City of Omaha confirms ransomware attack as states declare cyber emergencies</title>
-      <link>https://therecord.media/omaha-cyberattack-ransomware-nebraska</link>
-      <description>The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.
-
-// Category: breach // Severity: high // Sector: gov // Actor: Unattributed // Vector: Ransomware // Records (est.): 500,000 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/omaha-cyberattack-ransomware-nebraska</description>
-      <guid isPermaLink="false">obsidian-lake:item:0754c253199f9fae</guid>
-      <category>breach</category>
-      <category>high</category>
-      <category>gov</category>
-      <category>therecord</category>
-      <pubDate>Wed, 23 Dec 2026 20:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · CRITICAL] MoneyGram agrees to $5 million settlement after 2024 cyberattack</title>
-      <link>https://therecord.media/moneygram-new-york-state-5-million-settlement</link>
-      <description>New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.
-
-// Category: breach // Severity: critical // Sector: finance // Actor: Unattributed // Vector: Under investigation // Records (est.): 5,000,000 // $ (est.): $5,000,000 // Source: therecord // Original: https://therecord.media/moneygram-new-york-state-5-million-settlement</description>
-      <guid isPermaLink="false">obsidian-lake:item:bbafc4e6bd923696</guid>
-      <category>breach</category>
-      <category>critical</category>
-      <category>finance</category>
-      <category>therecord</category>
-      <pubDate>Wed, 23 Dec 2026 21:25:00 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack</title>
       <link>https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</link>
       <description>Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]
@@ -390,6 +350,59 @@
       <category>other</category>
       <category>databreaches.net</category>
       <pubDate>Sun, 27 Dec 2026 16:55:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Blackboard Breach Triggers Global Learning Platform Outage</title>
+      <link>https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/</link>
+      <description>&lt;p&gt;The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"&gt;Blackboard Breach Triggers Global Learning Platform Outage&lt;/a&gt; appeared first on &lt;a href="https://www.securityweek.com"&gt;SecurityWeek&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: info // Sector: gov // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: securityweek // Original: https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/</description>
+      <guid isPermaLink="false">obsidian-lake:item:cebee34a496eb3f5</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>gov</category>
+      <category>securityweek</category>
+      <pubDate>Mon, 28 Dec 2026 09:04:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] National Anti-Corruption Bureau of Ukraine reported a data breach involving detectives and threats against their families</title>
+      <link>https://databreaches.net/2026/12/28/national-anti-corruption-bureau-of-ukraine-reported-a-data-breach-involving-detectives-and-threats-against-their-families/</link>
+      <description>US News reports: On December 28, the National Anti-Corruption Bureau of Ukraine (NABU) announced a leak of personal data belonging to its employees and their family members, including those residing in temporarily occupied territories. Detectives began receiving phone calls from unknown individuals who possess confidential information and are exerting psychological pressure. The Bureau has asked...
+
+// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 28 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/28/national-anti-corruption-bureau-of-ukraine-reported-a-data-breach-involving-detectives-and-threats-against-their-families/</description>
+      <guid isPermaLink="false">obsidian-lake:item:04ccd43d0cd6e56e</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>other</category>
+      <category>databreaches.net</category>
+      <pubDate>Mon, 28 Dec 2026 12:56:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees</title>
+      <link>https://therecord.media/cyberattack-targets-hamburg-hacker-conference</link>
+      <description>The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.
+
+// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 40 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/cyberattack-targets-hamburg-hacker-conference</description>
+      <guid isPermaLink="false">obsidian-lake:item:cc794371447fc8ba</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>other</category>
+      <category>therecord</category>
+      <pubDate>Mon, 28 Dec 2026 17:15:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] University of Arizona delays classes after cyberattack</title>
+      <link>https://therecord.media/arizona-cyberattack-university-ai</link>
+      <description>A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.
+
+// Category: breach // Severity: info // Sector: education // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/arizona-cyberattack-university-ai</description>
+      <guid isPermaLink="false">obsidian-lake:item:8fc898b2f53af73a</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>education</category>
+      <category>therecord</category>
+      <pubDate>Mon, 28 Dec 2026 19:15:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

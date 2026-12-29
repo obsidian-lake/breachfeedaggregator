@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 10:30:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:15:42 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -244,34 +244,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · CRITICAL] Premise Health Insider Data Theft Incident Affects 2.76M Patients</title>
-      <link>https://www.hipaajournal.com/premise-health-telecare-corp-enara-health-data-breaches/</link>
-      <description>&lt;p&gt;Premise Health Holding Corp has announced that a former employee copied patient data without authorization. Data security incidents have also [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/premise-health-telecare-corp-enara-health-data-breaches/"&gt;Premise Health Insider Data Theft Incident Affects 2.76M Patients&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: critical // Sector: healthcare // Actor: Unattributed // Vector: Insider // Records (est.): 2,760,000 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/premise-health-telecare-corp-enara-health-data-breaches/</description>
-      <guid isPermaLink="false">obsidian-lake:item:5471b7b337e70b8e</guid>
-      <category>breach</category>
-      <category>critical</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Mon, 21 Dec 2026 06:00:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · HIGH] Quest Diagnostics: 2.45 Million Individuals Affected by October 2026 Security Incident</title>
-      <link>https://www.hipaajournal.com/quest-diagnostics-october-2026-data-breach/</link>
-      <description>&lt;p&gt;Quest Diagnostics has confirmed that an October 2026 security incident exposed the personal and protected health information of approximately 2.45 [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/quest-diagnostics-october-2026-data-breach/"&gt;Quest Diagnostics: 2.45 Million Individuals Affected by October 2026 Security Incident&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: high // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 2,450,000 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/quest-diagnostics-october-2026-data-breach/</description>
-      <guid isPermaLink="false">obsidian-lake:item:5bd1bf73cd40d110</guid>
-      <category>breach</category>
-      <category>high</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Mon, 21 Dec 2026 13:15:42 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</title>
       <link>https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/</link>
       <description>The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.
@@ -283,20 +255,6 @@
       <category>gov</category>
       <category>krebsonsecurity</category>
       <pubDate>Mon, 21 Dec 2026 23:05:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · CRITICAL] Abbott Notifies 14.5 Million Individuals About July 2026 Data Breach</title>
-      <link>https://www.hipaajournal.com/abbott-investigating-cyberattack-claims/</link>
-      <description>&lt;p&gt;Abbott has started mailing notification letters to individuals affected by a July 2026 cybersecurity incident. As The HIPAA Journal previously [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/abbott-investigating-cyberattack-claims/"&gt;Abbott Notifies 14.5 Million Individuals About July 2026 Data Breach&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: critical // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 14,500,000 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/abbott-investigating-cyberattack-claims/</description>
-      <guid isPermaLink="false">obsidian-lake:item:4d0e8750dfa2a8f2</guid>
-      <category>breach</category>
-      <category>critical</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[BREACH · INFO] Orlando Health Discloses Cyber Incident Affecting Florida and Alabama Hospitals</title>
@@ -313,32 +271,6 @@
       <pubDate>Wed, 23 Dec 2026 11:00:21 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack</title>
-      <link>https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</link>
-      <description>Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: bleepingcomputer // Original: https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</description>
-      <guid isPermaLink="false">obsidian-lake:item:ada30f1d438aafba</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>bleepingcomputer</category>
-      <pubDate>Sat, 26 Dec 2026 16:49:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack</title>
-      <link>https://databreaches.net/2026/12/27/orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattack/</link>
-      <description>Lawrence Abrams reports: Florida healthcare system Orlando Health has confirmed that it&amp;#8217;s recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. In an update published on its website, Orlando Health said it began taking IT systems offline on the evening of December 20 to protect patients and...
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,217 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/27/orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattack/</description>
-      <guid isPermaLink="false">obsidian-lake:item:21bf4617c5614f6d</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>databreaches.net</category>
-      <pubDate>Sun, 27 Dec 2026 13:04:12 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] FreakHosting LTD security breach: entire customer database copied (1)</title>
       <link>https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/</link>
       <description>A reader alerted us to this breach notification on FreakHosting&amp;#8217;s Discord server: &amp;#124;&amp;#124;@everyone&amp;#124;&amp;#124;: **Security breach at FREAKHOSTING: please change your passwords** On Saturday 26 December 2026, someone broke into our systems and copied our customer database. If you have or had an account with us, your details were in it. I&amp;#8217;m sorry. **What was copied**...
@@ -350,6 +282,20 @@
       <category>other</category>
       <category>databreaches.net</category>
       <pubDate>Sun, 27 Dec 2026 16:55:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Healthcare Data Breach Statistics – Updated for 2026</title>
+      <link>https://www.hipaajournal.com/healthcare-data-breach-statistics/</link>
+      <description>&lt;p&gt;The HIPAA Journal has compiled healthcare data breach statistics from October 2009, when the Department of Health and Human Services [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/healthcare-data-breach-statistics/"&gt;Healthcare Data Breach Statistics &amp;#8211; Updated for 2026&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/healthcare-data-breach-statistics/</description>
+      <guid isPermaLink="false">obsidian-lake:item:f4b11226d1117c50</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>healthcare</category>
+      <category>hipaajournal</category>
+      <pubDate>Mon, 28 Dec 2026 07:30:48 +0000</pubDate>
     </item>
     <item>
       <title>[BREACH · INFO] Blackboard Breach Triggers Global Learning Platform Outage</title>
@@ -379,30 +325,71 @@
       <pubDate>Mon, 28 Dec 2026 12:56:44 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees</title>
-      <link>https://therecord.media/cyberattack-targets-hamburg-hacker-conference</link>
-      <description>The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.
+      <title>[BREACH · INFO] Wyoming Governor Gordon declares state of emergency in response to cyberattacks</title>
+      <link>https://databreaches.net/2026/12/29/wyoming-governor-gordon-declares-state-of-emergency-in-response-to-cyberattacks/</link>
+      <description>Laramie Boomerang reports:  Gov. Mark Gordon held a press conference Monday to declare a state of emergency, following the most recent cyberattack, which forced many government websites, including that of the governor’s and secretary of state’s offices, to be taken down due to application vulnerabilities. “This executive order ensures Wyoming bring the full weight of...
 
-// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 40 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/cyberattack-targets-hamburg-hacker-conference</description>
-      <guid isPermaLink="false">obsidian-lake:item:cc794371447fc8ba</guid>
+// Category: breach // Severity: info // Sector: gov // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/29/wyoming-governor-gordon-declares-state-of-emergency-in-response-to-cyberattacks/</description>
+      <guid isPermaLink="false">obsidian-lake:item:4e04aab099b44ee9</guid>
       <category>breach</category>
       <category>info</category>
-      <category>other</category>
-      <category>therecord</category>
-      <pubDate>Mon, 28 Dec 2026 17:15:00 +0000</pubDate>
+      <category>gov</category>
+      <category>databreaches.net</category>
+      <pubDate>Tue, 29 Dec 2026 12:40:12 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] University of Arizona delays classes after cyberattack</title>
-      <link>https://therecord.media/arizona-cyberattack-university-ai</link>
-      <description>A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.
+      <title>[BREACH · CRITICAL] Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach</title>
+      <link>https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach</link>
+      <description>The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor identification protocols that protected its virtual private network in October 2024.
 
-// Category: breach // Severity: info // Sector: education // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/arizona-cyberattack-university-ai</description>
-      <guid isPermaLink="false">obsidian-lake:item:8fc898b2f53af73a</guid>
+// Category: breach // Severity: critical // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 2,025,000,000,000 // $ (est.): $7,000,000 // Source: therecord // Original: https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach</description>
+      <guid isPermaLink="false">obsidian-lake:item:2c91eb7e3b651407</guid>
       <category>breach</category>
-      <category>info</category>
-      <category>education</category>
+      <category>critical</category>
+      <category>healthcare</category>
       <category>therecord</category>
-      <pubDate>Mon, 28 Dec 2026 19:15:00 +0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 13:27:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · CRITICAL] Attorney General James Secures $7 Million From Yale New Haven Health for Failing to Protect Patients’ Data; Settlement Requires Security Improvements</title>
+      <link>https://databreaches.net/2026/12/29/attorney-general-james-secures-7-million-from-yale-new-haven-health-for-failing-to-protect-patients-data-settlement-requires-security-improvements/</link>
+      <description>Another data breach enforcement action by New York&amp;#8217;s Attorney General. Note the cybersecurity improvements required by the settlement. December 28, 2026 NEW YORK – New York Attorney General Letitia James today joined the attorneys general of Connecticut and Massachusetts in securing $7 million from Yale New Haven Health, an academic health system based in Connecticut,...
+
+// Category: breach // Severity: critical // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 7,000,000 // $ (est.): $7,000,000 // Source: databreaches.net // Original: https://databreaches.net/2026/12/29/attorney-general-james-secures-7-million-from-yale-new-haven-health-for-failing-to-protect-patients-data-settlement-requires-security-improvements/</description>
+      <guid isPermaLink="false">obsidian-lake:item:58e905eec88b208a</guid>
+      <category>breach</category>
+      <category>critical</category>
+      <category>healthcare</category>
+      <category>databreaches.net</category>
+      <pubDate>Tue, 29 Dec 2026 15:14:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · HIGH] Shields Health to Pay $500,000 to Settle Massachusetts AG Data Breach Investigation</title>
+      <link>https://www.hipaajournal.com/shields-health-settlement-massachusetts-ag/</link>
+      <description>&lt;p&gt;The Massachusetts Attorney General’s Office reached a settlement with Shields Health Care Group, Inc. (now known as Shields Health) over [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/shields-health-settlement-massachusetts-ag/"&gt;Shields Health to Pay $500,000 to Settle Massachusetts AG Data Breach Investigation&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: high // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 500,000 // $ (est.): $500,000 // Source: hipaajournal // Original: https://www.hipaajournal.com/shields-health-settlement-massachusetts-ag/</description>
+      <guid isPermaLink="false">obsidian-lake:item:87db7b0db7006d30</guid>
+      <category>breach</category>
+      <category>high</category>
+      <category>healthcare</category>
+      <category>hipaajournal</category>
+      <pubDate>Tue, 29 Dec 2026 16:15:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · HIGH] OhioHealth Data Breach Affects 3 Million Individuals</title>
+      <link>https://www.hipaajournal.com/ohiohealth-data-breach/</link>
+      <description>&lt;p&gt;OhioHealth, a nonprofit, faith-based healthcare system based in Columbus, Ohio, is notifying approximately 3 million patients, physicians, and advanced practice [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/ohiohealth-data-breach/"&gt;OhioHealth Data Breach Affects 3 Million Individuals&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: high // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 3,000,000 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/ohiohealth-data-breach/</description>
+      <guid isPermaLink="false">obsidian-lake:item:4aff8403fc9bd772</guid>
+      <category>breach</category>
+      <category>high</category>
+      <category>healthcare</category>
+      <category>hipaajournal</category>
+      <pubDate>Tue, 29 Dec 2026 17:04:35 +0000</pubDate>
     </item>
   </channel>
 </rss>

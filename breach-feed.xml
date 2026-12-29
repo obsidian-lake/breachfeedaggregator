@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 18:15:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:52:29 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -336,19 +336,6 @@
       <category>gov</category>
       <category>databreaches.net</category>
       <pubDate>Tue, 29 Dec 2026 12:40:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · CRITICAL] Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach</title>
-      <link>https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach</link>
-      <description>The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor identification protocols that protected its virtual private network in October 2024.
-
-// Category: breach // Severity: critical // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 2,025,000,000,000 // $ (est.): $7,000,000 // Source: therecord // Original: https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach</description>
-      <guid isPermaLink="false">obsidian-lake:item:2c91eb7e3b651407</guid>
-      <category>breach</category>
-      <category>critical</category>
-      <category>healthcare</category>
-      <category>therecord</category>
-      <pubDate>Tue, 29 Dec 2026 13:27:00 +0000</pubDate>
     </item>
     <item>
       <title>[BREACH · CRITICAL] Attorney General James Secures $7 Million From Yale New Haven Health for Failing to Protect Patients’ Data; Settlement Requires Security Improvements</title>

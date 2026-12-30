@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:02:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:22:45 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -271,19 +271,6 @@
       <pubDate>Wed, 23 Dec 2026 11:00:21 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] FreakHosting LTD security breach: entire customer database copied (1)</title>
-      <link>https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/</link>
-      <description>A reader alerted us to this breach notification on FreakHosting&amp;#8217;s Discord server: &amp;#124;&amp;#124;@everyone&amp;#124;&amp;#124;: **Security breach at FREAKHOSTING: please change your passwords** On Saturday 26 December 2026, someone broke into our systems and copied our customer database. If you have or had an account with us, your details were in it. I&amp;#8217;m sorry. **What was copied**...
-
-// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,217 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/</description>
-      <guid isPermaLink="false">obsidian-lake:item:63a1f5070c9ff2ff</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>other</category>
-      <category>databreaches.net</category>
-      <pubDate>Sun, 27 Dec 2026 16:55:49 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] Healthcare Data Breach Statistics – Updated for 2026</title>
       <link>https://www.hipaajournal.com/healthcare-data-breach-statistics/</link>
       <description>&lt;p&gt;The HIPAA Journal has compiled healthcare data breach statistics from October 2009, when the Department of Health and Human Services [&amp;#8230;]&lt;/p&gt;
@@ -405,6 +392,19 @@
       <category>healthcare</category>
       <category>hipaajournal</category>
       <pubDate>Wed, 30 Dec 2026 13:02:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Rhode Island cancels New Year court dates after cyberattack</title>
+      <link>https://therecord.media/rhode-island-cancels-court-dates-after-incident</link>
+      <description>The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.
+
+// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 27 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/rhode-island-cancels-court-dates-after-incident</description>
+      <guid isPermaLink="false">obsidian-lake:item:a0d692c8718f3b2b</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>other</category>
+      <category>therecord</category>
+      <pubDate>Wed, 30 Dec 2026 19:55:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

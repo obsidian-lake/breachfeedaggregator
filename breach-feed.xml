@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:16:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:02:40 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -298,20 +298,6 @@
       <pubDate>Mon, 28 Dec 2026 07:30:48 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] Blackboard Breach Triggers Global Learning Platform Outage</title>
-      <link>https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/</link>
-      <description>&lt;p&gt;The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"&gt;Blackboard Breach Triggers Global Learning Platform Outage&lt;/a&gt; appeared first on &lt;a href="https://www.securityweek.com"&gt;SecurityWeek&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: info // Sector: gov // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: securityweek // Original: https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/</description>
-      <guid isPermaLink="false">obsidian-lake:item:cebee34a496eb3f5</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>gov</category>
-      <category>securityweek</category>
-      <pubDate>Mon, 28 Dec 2026 09:04:53 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] National Anti-Corruption Bureau of Ukraine reported a data breach involving detectives and threats against their families</title>
       <link>https://databreaches.net/2026/12/28/national-anti-corruption-bureau-of-ukraine-reported-a-data-breach-involving-detectives-and-threats-against-their-families/</link>
       <description>US News reports: On December 28, the National Anti-Corruption Bureau of Ukraine (NABU) announced a leak of personal data belonging to its employees and their family members, including those residing in temporarily occupied territories. Detectives began receiving phone calls from unknown individuals who possess confidential information and are exerting psychological pressure. The Bureau has asked...
@@ -377,6 +363,48 @@
       <category>healthcare</category>
       <category>hipaajournal</category>
       <pubDate>Tue, 29 Dec 2026 17:04:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · HIGH] ezTaxReturn Data Breach Impacts 2.6 Million People</title>
+      <link>https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/</link>
+      <description>&lt;p&gt;ezTaxReturn provides online services for preparing and filing federal and state tax returns.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/"&gt;ezTaxReturn Data Breach Impacts 2.6 Million People&lt;/a&gt; appeared first on &lt;a href="https://www.securityweek.com"&gt;SecurityWeek&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: high // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 2,600,000 // $ (est.): $0 // Source: securityweek // Original: https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/</description>
+      <guid isPermaLink="false">obsidian-lake:item:f50aecb549cc8ac6</guid>
+      <category>breach</category>
+      <category>high</category>
+      <category>other</category>
+      <category>securityweek</category>
+      <pubDate>Wed, 30 Dec 2026 07:23:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] Wyoming Becomes Fourth State to Declare Cyber Emergency in December</title>
+      <link>https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/</link>
+      <description>&lt;p&gt;Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"&gt;Wyoming Becomes Fourth State to Declare Cyber Emergency in December&lt;/a&gt; appeared first on &lt;a href="https://www.securityweek.com"&gt;SecurityWeek&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 0 // $ (est.): $0 // Source: securityweek // Original: https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/</description>
+      <guid isPermaLink="false">obsidian-lake:item:070392060ffc3ef8</guid>
+      <category>breach</category>
+      <category>info</category>
+      <category>other</category>
+      <category>securityweek</category>
+      <pubDate>Wed, 30 Dec 2026 09:03:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · CRITICAL] Yale New Haven Health to Pay $7 Million to Resolve Multistate Data Breach Investigation</title>
+      <link>https://www.hipaajournal.com/yale-new-haven-health-settlement-ny-ct-ma/</link>
+      <description>&lt;p&gt;New York Attorney General Letitia James has announced a $7 million settlement with Yale New Haven Health Services Corporation. The [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/yale-new-haven-health-settlement-ny-ct-ma/"&gt;Yale New Haven Health to Pay $7 Million to Resolve Multistate Data Breach Investigation&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: critical // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 7,000,000 // $ (est.): $7,000,000 // Source: hipaajournal // Original: https://www.hipaajournal.com/yale-new-haven-health-settlement-ny-ct-ma/</description>
+      <guid isPermaLink="false">obsidian-lake:item:55c0612a479121c4</guid>
+      <category>breach</category>
+      <category>critical</category>
+      <category>healthcare</category>
+      <category>hipaajournal</category>
+      <pubDate>Wed, 30 Dec 2026 13:02:36 +0000</pubDate>
     </item>
   </channel>
 </rss>

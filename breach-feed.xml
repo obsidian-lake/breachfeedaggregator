@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Obsidian Lake Breach + Surveillance Aggregator v1.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:23:10 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:39:02 +0000</lastBuildDate>
     <item>
       <title>[BREACH · INFO] How Booz Allen Hamilton Exposed Pentagon Access Keys</title>
       <link>https://www.upguard.com/labs/data-leaks/spy-games-booz-allen-hamilton-pentagon</link>
@@ -257,20 +257,6 @@
       <pubDate>Mon, 21 Dec 2026 23:05:56 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] Orlando Health Discloses Cyber Incident Affecting Florida and Alabama Hospitals</title>
-      <link>https://www.hipaajournal.com/orlando-health-cyber-incident/</link>
-      <description>&lt;p&gt;Orlando Health has experienced a cyber incident that has affected its electronic systems and phone lines. Data breaches have been [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/orlando-health-cyber-incident/"&gt;Orlando Health Discloses Cyber Incident Affecting Florida and Alabama Hospitals&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
-
-// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,230 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/orlando-health-cyber-incident/</description>
-      <guid isPermaLink="false">obsidian-lake:item:a10543014e5491bb</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>healthcare</category>
-      <category>hipaajournal</category>
-      <pubDate>Wed, 23 Dec 2026 11:00:21 +0000</pubDate>
-    </item>
-    <item>
       <title>[BREACH · INFO] Healthcare Data Breach Statistics – Updated for 2026</title>
       <link>https://www.hipaajournal.com/healthcare-data-breach-statistics/</link>
       <description>&lt;p&gt;The HIPAA Journal has compiled healthcare data breach statistics from October 2009, when the Department of Health and Human Services [&amp;#8230;]&lt;/p&gt;
@@ -283,19 +269,6 @@
       <category>healthcare</category>
       <category>hipaajournal</category>
       <pubDate>Mon, 28 Dec 2026 07:30:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>[BREACH · INFO] National Anti-Corruption Bureau of Ukraine reported a data breach involving detectives and threats against their families</title>
-      <link>https://databreaches.net/2026/12/28/national-anti-corruption-bureau-of-ukraine-reported-a-data-breach-involving-detectives-and-threats-against-their-families/</link>
-      <description>US News reports: On December 28, the National Anti-Corruption Bureau of Ukraine (NABU) announced a leak of personal data belonging to its employees and their family members, including those residing in temporarily occupied territories. Detectives began receiving phone calls from unknown individuals who possess confidential information and are exerting psychological pressure. The Bureau has asked...
-
-// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 28 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/28/national-anti-corruption-bureau-of-ukraine-reported-a-data-breach-involving-detectives-and-threats-against-their-families/</description>
-      <guid isPermaLink="false">obsidian-lake:item:04ccd43d0cd6e56e</guid>
-      <category>breach</category>
-      <category>info</category>
-      <category>other</category>
-      <category>databreaches.net</category>
-      <pubDate>Mon, 28 Dec 2026 12:56:44 +0000</pubDate>
     </item>
     <item>
       <title>[BREACH · INFO] Wyoming Governor Gordon declares state of emergency in response to cyberattacks</title>
@@ -394,17 +367,45 @@
       <pubDate>Wed, 30 Dec 2026 13:02:36 +0000</pubDate>
     </item>
     <item>
-      <title>[BREACH · INFO] Rhode Island cancels New Year court dates after cyberattack</title>
-      <link>https://therecord.media/rhode-island-cancels-court-dates-after-incident</link>
-      <description>The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.
+      <title>[BREACH · CRITICAL] Baylor Scott &amp; White Health Data Breach May Affect Almost 8.78M Individuals</title>
+      <link>https://www.hipaajournal.com/baylor-scott-white-health-data-breach/</link>
+      <description>&lt;p&gt;Baylor Scott &amp;#38; White Health, the largest nonprofit health system in Texas, has notified the Texas attorney general about a [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/baylor-scott-white-health-data-breach/"&gt;Baylor Scott &amp;#038; White Health Data Breach May Affect Almost 8.78M Individuals&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
 
-// Category: breach // Severity: info // Sector: other // Actor: Unattributed // Vector: Under investigation // Records (est.): 27 // $ (est.): $0 // Source: therecord // Original: https://therecord.media/rhode-island-cancels-court-dates-after-incident</description>
-      <guid isPermaLink="false">obsidian-lake:item:a0d692c8718f3b2b</guid>
+// Category: breach // Severity: critical // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 8,780,000 // $ (est.): $0 // Source: hipaajournal // Original: https://www.hipaajournal.com/baylor-scott-white-health-data-breach/</description>
+      <guid isPermaLink="false">obsidian-lake:item:19d48823a693b635</guid>
+      <category>breach</category>
+      <category>critical</category>
+      <category>healthcare</category>
+      <category>hipaajournal</category>
+      <pubDate>Thu, 31 Dec 2026 13:12:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · HIGH] MCBS Agrees to Pay $2.3 Million to Settle Data Breach Lawsuit</title>
+      <link>https://www.hipaajournal.com/mcbs-data-breach-settlement/</link>
+      <description>&lt;p&gt;MCBS, LLC, has settled class action litigation stemming from a September 2025 data breach that affected 1,261,464 patients of its [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.hipaajournal.com/mcbs-data-breach-settlement/"&gt;MCBS Agrees to Pay $2.3 Million to Settle Data Breach Lawsuit&lt;/a&gt; appeared first on &lt;a href="https://www.hipaajournal.com"&gt;The HIPAA Journal&lt;/a&gt;.&lt;/p&gt;
+
+// Category: breach // Severity: high // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 2,300,000 // $ (est.): $2,300,000 // Source: hipaajournal // Original: https://www.hipaajournal.com/mcbs-data-breach-settlement/</description>
+      <guid isPermaLink="false">obsidian-lake:item:7d9fb57d32c8fd0a</guid>
+      <category>breach</category>
+      <category>high</category>
+      <category>healthcare</category>
+      <category>hipaajournal</category>
+      <pubDate>Thu, 31 Dec 2026 14:00:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>[BREACH · INFO] ARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health Hospitals</title>
+      <link>https://databreaches.net/2026/12/31/artex-cyberattack-disrupts-it-systems-at-28-orlando-health-hospitals/</link>
+      <description>Deeba Ahmed reports: Orlando Health is working towards restoring hospital IT systems after suffering a cyberattack involving ARTEX, an AI-enabled hacking tool. It is one of Florida’s major healthcare providers operating 28 hospitals across Florida, Alabama and Puerto Rico. Orlando Health took select IT systems offline on December 20, 2026, to protect patients and staff...
+
+// Category: breach // Severity: info // Sector: healthcare // Actor: Unattributed // Vector: Under investigation // Records (est.): 2,026 // $ (est.): $0 // Source: databreaches.net // Original: https://databreaches.net/2026/12/31/artex-cyberattack-disrupts-it-systems-at-28-orlando-health-hospitals/</description>
+      <guid isPermaLink="false">obsidian-lake:item:90c5b1ae361d66c0</guid>
       <category>breach</category>
       <category>info</category>
-      <category>other</category>
-      <category>therecord</category>
-      <pubDate>Wed, 30 Dec 2026 19:55:00 +0000</pubDate>
+      <category>healthcare</category>
+      <category>databreaches.net</category>
+      <pubDate>Thu, 31 Dec 2026 14:30:07 +0000</pubDate>
     </item>
   </channel>
 </rss>
